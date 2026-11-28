@@ -237,7 +237,7 @@ onMounted(() => {
                                 <p class="font-mono text-sm text-white">Mark Jervin Villones</p>
                                 <p class="mt-1 text-xs font-Poppins text-white/60">Front-end Developer</p>
                             </div>
-                            <span class="text-[11px] font-mono text-white/55">RIZAL, PH</span>
+                            <span class="text-[11px] font-mono text-white/55 mt-6">RIZAL, PH</span>
                         </div>
                     </div>
                 </div>
@@ -355,7 +355,7 @@ onMounted(() => {
                 class="mx-auto max-w-5xl w-full grid 2xl:grid-cols-3 md:grid-cols-3 grid-cols-1 pt-2 2xl:gap-4 gap-3.5">
                 <div ref="proj" v-for="pro in project" :key="pro.id">
                     <div
-                        class="p-6 grid grid-cols-1 gap-2.5 text-slate-100 light:text-gray-800 bg-black/90 border border-white/10 light:bg-white light:border-black/10 transition-colors duration-500 rounded-2xl h-full shadow-2xl shadow-black/60 light:shadow-gray-300/30 hover:-translate-y-2 transition-all duration-500">
+                        class="p-6 grid grid-cols-1 gap-2.5 text-slate-100 light:text-gray-800 bg-black/90 border border-white/10 light:bg-white light:border-black/10 transition-colors duration-500 rounded-2xl h-full shadow-2xl shadow-black/60 light:shadow-gray-300/40 hover:-translate-y-2 transition-all duration-500">
                         <div class="flex items-start justify-start gap-4">
                             <img :src="pro.img" alt="" class="h-13 w-14 object-cover rounded-xl">
                             <div>
@@ -449,7 +449,7 @@ onMounted(() => {
                     </svg></router-link>
             </div>
             <div class="mt-8">
-                <h1 class="font-Poppins light:text-black/50 text-white/70">Front End</h1>
+                <h1 class="font-Poppins text-sm light:text-black/50 text-white/70">Front End</h1>
                 <div class="grid 2xl:grid-cols-7 grid-cols-5 gap-2.5 w-fit text-gray-500 mt-2">
                     <div v-for="front in frontend" :key="front.id">
                         <div
@@ -466,7 +466,7 @@ onMounted(() => {
                 </div>
             </div>
             <div class="mt-6">
-                <h1 class="font-Poppins light:text-black/50 text-white/70">Back End</h1>
+                <h1 class="font-Poppins text-sm light:text-black/50 text-white/70">Back End</h1>
                 <div class="grid 2xl:grid-cols-7 grid-cols-5 gap-2.5 w-fit text-gray-500 mt-2">
                     <div v-for="Back in Backend" :key="Back.id">
                         <div
@@ -483,7 +483,7 @@ onMounted(() => {
                 </div>
             </div>
             <div class="mt-6">
-                <h1 class="font-Poppins light:text-black/50 text-white/70">Database</h1>
+                <h1 class="font-Poppins text-sm light:text-black/50 text-white/70">Database</h1>
                 <div class="grid 2xl:grid-cols-7 grid-cols-5 gap-2.5 w-fit text-gray-500 mt-2">
                     <div v-for="data in Databases" :key="data.id">
                         <div
@@ -501,6 +501,4 @@ onMounted(() => {
             </div>
         </main>
     </section>
-
-    <Footer class="font-mono" />
 </template>

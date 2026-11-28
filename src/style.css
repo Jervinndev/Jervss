@@ -47,7 +47,8 @@ html:not(light) ::selection {
 
 html {
   /* Default: Dark Mode Setup */
-  background-color: #000
+  background-color: #000;
+  scroll-behavior: smooth;
 }
 
 /* --- LIGHT MODE OVERRIDE --- */

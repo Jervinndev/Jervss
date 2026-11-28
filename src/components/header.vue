@@ -7,7 +7,6 @@ const emit = defineEmits(['toggle-sidebar']);
 const isScrolled = ref(false);
 
 const handleScroll = () => {
-    // 1. Gawing '>' para maging true kapag lumagpas sa 20px pababa
     isScrolled.value = window.scrollY > 50;
 };
 

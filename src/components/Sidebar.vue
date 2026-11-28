@@ -15,7 +15,7 @@ defineProps({
 
 const emit = defineEmits(['close'])
 
-const { Currenttheme, setDark, setLight, setSystem } = useTheme()
+const { themeMode, setDark, setLight, setSystem } = useTheme()
 const { isMuted, toggleMute } = useSound()
 const isDesktop = useMediaQuery('(min-width: 640px)')
 
@@ -26,31 +26,37 @@ const overlay = ref(null);
     <Transition enter-active-class="transition-transform duration-300 ease-out"
         leave-active-class="transition-transform duration-300 ease-in" enter-from-class="-translate-x-full"
         enter-to-class="translate-x-0" leave-from-class="translate-x-0" leave-to-class="-translate-x-full">
-        <section v-if="isOpen || isDesktop" class="h-full"
+        <section v-if="isOpen || isDesktop" class="h-full "
             :class="isOpen ? 'fixed inset-0 z-150 flex bg-black/50 sm:static sm:bg-transparent w-70' : 'hidden sm:block'"
             @click="emit('close')">
             <aside
-                class="flex items-start justify-start h-full w-70 light:text-gray-900 light:bg-white bg-black z-50 2xl:border border-r light:border-black/10 border-white/10">
+                class="flex items-start justify-start h-full w-70 2xl:rounded-2xl rounded-none light:text-gray-900 light:bg-white bg-black z-50 2xl:border border-r light:border-black/10 border-white/10">
                 <nav
                     class="mx-auto max-w-7xl w-full h-full light:text-black/60 light:bg-transparent text-white/80 flex flex-col items-start justify-between sm:p-3 md:p-6 p-4">
                     <div class="flex flex-col items-start justify-start w-full">
                         <div class="flex items-center justify-between w-full">
                             <router-link to="/"
                                 class="font-black font-mono light:text-black text-white">Jervss</router-link>
-                            <div @click="handleThemeToggle"
-                                class=" p-0.5 rounded-4xl flex items-center justify-center gap-0.5 light:bg-gray-100 bg-black cursor-pointer">
-                                <div @click="setDark"
-                                    class="light:bg-white bg-white/10  border border-white/10 light:border-black/10 p-1.5 rounded-4xl">
+                            <div
+                                class="p-0.5 rounded-4xl flex items-center justify-center gap-0.5 light:bg-gray-100 bg-black">
+                                <button type="button" @click="setDark" :aria-pressed="themeMode === 'dark'"
+                                    aria-label="Dark theme"
+                                    :class="themeMode === 'dark' ? 'bg-white/10 text-white/30 border-white/5' : 'bg-transparent text-white/60 border-transparent light:text-black/50'"
+                                    class="border p-1.5 rounded-4xl transition-colors">
                                     <Moon size="16" />
-                                </div>
-                                <div @click="setLight"
-                                    class="light:bg-white bg-white/10 border border-white/10 light:border-black/10 p-1.5 rounded-4xl">
+                                </button>
+                                <button type="button" @click="setLight" :aria-pressed="themeMode === 'light'"
+                                    aria-label="Light theme"
+                                    :class="themeMode === 'light' ? 'bg-white text-black border-white' : 'bg-transparent text-white/60 border-transparent light:text-black/50'"
+                                    class="border p-1.5 rounded-4xl transition-colors">
                                     <Sun size="16" />
-                                </div>
-                                <div @click="setSystem"
-                                    class="light:bg-white bg-white/10 border border-white/10 light:border-black/10 p-1.5 rounded-4xl">
+                                </button>
+                                <button type="button" @click="setSystem" :aria-pressed="themeMode === 'system'"
+                                    aria-label="System theme"
+                                    :class="themeMode === 'system' ? 'bg-white/10 text-white/30 border-white/5' : 'bg-transparent text-white/60 border-transparent light:text-black/50'"
+                                    class="border p-1.5 rounded-4xl transition-colors">
                                     <Laptop2 size="16" />
-                                </div>
+                                </button>
                             </div>
                             <div @click="toggleMute"
                                 class="light:bg-white bg-white/10 border border-white/10 light:border-black/10 p-1.5 rounded-4xl">
