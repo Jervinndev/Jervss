@@ -51,18 +51,16 @@ onMounted(() => {
     <section ref="parasec">
         <div class="w-full flex items-center justify-center flex-col mt-10">
             <div
-                class="mx-auto max-w-5xl w-full py-3 2xl:px-3 px-1 flex items-center justify-between border-b border-white/10 light:border-black/10 transition-colors duration-500">
+                class="mx-auto max-w-5xl w-full py-3 2xl:px-3 px-1 flex items-center justify-between border-b border-gray-300/10 light:border-black/10 transition-colors duration-500">
                 <router-link to="/hero"
                     class="flex items-center justify-center gap-1 text-[12px] font-normal font-mono text-white/70 light:text-black/70">BACK
                     TO HOME
                 </router-link>
                 <span class="text-[12px] font-mono text-white/40 light:text-black/40">04 / SERVICES</span>
             </div>
-            <div
-                ref="servicesRef"
-                class="mx-auto max-w-5xl w-full py-5 2xl:px-3 px-1 grid sm:grid-cols-2 gap-3">
+            <div ref="servicesRef" class="mx-auto max-w-5xl w-full py-5 2xl:px-3 px-1 grid sm:grid-cols-2 gap-3">
                 <article v-for="service in services" :key="service.id"
-                    class="flex min-h-36 items-start gap-4 rounded-lg border border-white/10 bg-[#0d0d0d] p-4 light:border-black/10 light:bg-white">
+                    class="flex min-h-36 items-start gap-4 rounded-lg border border-gray-300/10 bg-black p-4 light:border-black/10 light:bg-white">
                     <span class="font-mono text-xs text-white/35 light:text-black/35">
                         {{ String(service.id).padStart(2, '0') }}
                     </span>

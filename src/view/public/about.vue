@@ -17,7 +17,7 @@ const workPrinciples = [
 <template>
     <section class="w-full px-1 mt-10 transition-colors duration-500">
         <main class="mx-auto max-w-5xl w-full">
-            <div class="flex items-center justify-between border-b border-white/10 light:border-black/10 py-3">
+            <div class="flex items-center justify-between border-b border-gray-300/10 light:border-black/10 py-3">
                 <router-link to="/hero"
                     class="text-[12px] font-normal font-mono text-white/60 hover:text-white light:text-black/60 light:hover:text-black transition-colors">
                     BACK TO HOME
@@ -46,12 +46,12 @@ const workPrinciples = [
                     </p>
                     <div class="mt-6 flex flex-wrap gap-2">
                         <span v-for="skill in ['Front-end development', 'UI/UX', 'Visual design']" :key="skill"
-                            class="rounded-full border border-white/10 light:border-black/10 px-3 py-1.5 text-xs font-mono text-white/55 light:text-black/55">
+                            class="rounded-full border border-gray-300/10 light:border-black/10 px-3 py-1.5 text-xs font-mono text-white/55 light:text-black/55">
                             {{ skill }}
                         </span>
                     </div>
                 </div>
-                <div class="md:border-l md:border-white/10 md:light:border-black/10 md:pl-6 flex flex-col gap-5">
+                <div class="md:border-l md:border-gray-300/10 md:light:border-black/10 md:pl-6 flex flex-col gap-5">
                     <div>
                         <p class="font-mono text-[11px] tracking-wider text-white/35 light:text-black/40">BASED IN</p>
                         <p class="mt-2 font-Poppins text-sm text-white/75 light:text-black/75">Binangonan, Rizal</p>
@@ -73,7 +73,7 @@ const workPrinciples = [
                 </div>
             </div>
 
-            <section aria-labelledby="process-title" class="border-t border-white/10 light:border-black/10 py-7">
+            <section aria-labelledby="process-title" class="border-t border-gray-300/10 light:border-black/10 py-7">
                 <div class="mb-4 flex items-end justify-between gap-4">
                     <div>
                         <p class="text-xs font-mono text-white/40 light:text-black/40">MY WORKFLOW</p>
@@ -88,7 +88,7 @@ const workPrinciples = [
                 </div>
                 <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
                     <article v-for="step in processSteps" :key="step.number"
-                        class="rounded-lg border border-white/10 light:border-black/10 bg-[#0d0d0d] light:bg-white p-4 md:p-5">
+                        class="rounded-lg border border-gray-300/10 light:border-black/10 bg-[#0d0d0d] light:bg-white p-4 md:p-5">
                         <div class="flex items-center justify-between">
                             <span class="font-mono text-xs tracking-widest text-white/40 light:text-black/45">
                                 {{ step.phase }}
@@ -106,13 +106,14 @@ const workPrinciples = [
             </section>
 
             <section aria-labelledby="principles-title"
-                class="border-t border-white/10 light:border-black/10 pt-6 mb-8">
-                <h2 id="principles-title" class="mb-4 text-xs font-mono tracking-widest text-white/40 light:text-black/40">
+                class="border-t border-gray-300/10 light:border-black/10 pt-6 mb-8">
+                <h2 id="principles-title"
+                    class="mb-4 text-xs font-mono tracking-widest text-white/40 light:text-black/40">
                     WHAT MATTERS IN MY WORK
                 </h2>
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
                     <article v-for="principle in workPrinciples" :key="principle.title"
-                        class="rounded-lg border border-white/10 light:border-black/10 bg-[#0d0d0d] light:bg-white p-4">
+                        class="rounded-lg border border-gray-300/10 light:border-black/10 bg-[#0d0d0d] light:bg-white p-4">
                         <h3 class="font-Poppins text-sm font-medium text-white/80 light:text-black/80">
                             {{ principle.title }}
                         </h3>

@@ -30,7 +30,7 @@ const overlay = ref(null);
             :class="isOpen ? 'fixed inset-0 z-150 flex bg-black/50 sm:static sm:bg-transparent w-70' : 'hidden sm:block'"
             @click="emit('close')">
             <aside
-                class="flex items-start justify-start h-full w-70 2xl:rounded-2xl rounded-none light:text-gray-900 light:bg-white bg-black z-50 2xl:border border-r light:border-black/10 border-white/5">
+                class="flex items-start justify-start h-full w-70 2xl:rounded-2xl rounded-none light:text-gray-900 light:bg-white bg-black z-50 2xl:border border-r light:border-black/10 border-gray-300/10">
                 <nav
                     class="mx-auto max-w-7xl w-full h-full light:text-black/60 light:bg-transparent text-white/80 flex flex-col items-start justify-between sm:p-3 md:p-6 p-4">
                     <div class="flex flex-col items-start justify-start w-full">

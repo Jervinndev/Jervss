@@ -165,7 +165,7 @@ onMounted(() => {
 <template>
     <section class="w-full px-1 mt-10 transition-colors duration-500">
         <div class="mx-auto max-w-5xl w-full">
-            <div class="flex items-center justify-between border-b border-white/10 light:border-black/10 py-3">
+            <div class="flex items-center justify-between border-b border-gray-300/10 light:border-black/10 py-3">
                 <router-link to="/hero"
                     class="text-[12px] font-mono text-white/60 hover:text-white light:text-black/60 light:hover:text-black transition-colors">
                     BACK TO HOME
@@ -176,7 +176,7 @@ onMounted(() => {
             <div class="grid md:grid-cols-3 grid-cols-1 pt-5 gap-3.5 md:gap-4">
                 <div ref="proj" v-for="pro in project" :key="pro.id">
                     <div
-                        class="p-5 md:p-6 grid grid-cols-1 gap-2.5 text-slate-100 light:text-gray-800 bg-[#0d0d0d] border border-white/10 light:bg-white light:border-black/10 transition-colors duration-500 rounded-xl h-full shadow-2xl shadow-black/60 light:shadow-gray-300/40 hover:-translate-y-1 transition-all duration-300">
+                        class="p-5 md:p-6 grid grid-cols-1 gap-2.5 text-slate-100 light:text-gray-800 bg-black border border-gray-300/10 light:bg-white light:border-black/10 transition-colors duration-500 rounded-xl h-full shadow-2xl shadow-black/60 light:shadow-gray-300/40 hover:-translate-y-1 transition-all duration-300">
                         <div class="flex items-start justify-start gap-4">
                             <img :src="pro.img" alt="" class="h-15 w-15 object-cover rounded-xl">
                             <div>
@@ -201,7 +201,7 @@ onMounted(() => {
             </div>
 
             <section aria-labelledby="gallery-title"
-                class="mt-8 border-t border-white/10 light:border-black/10 pt-6 pb-8">
+                class="mt-8 border-t border-gray-300/10 light:border-black/10 pt-6 pb-8">
                 <div class="mb-4 flex items-end justify-between gap-4">
                     <div>
                         <p class="text-xs font-mono text-white/40 light:text-black/40">PROJECT ARCHIVE</p>
@@ -216,7 +216,7 @@ onMounted(() => {
                     <div v-for="(column, columnIndex) in projectGallery" :key="columnIndex"
                         class="flex flex-col gap-2.5 md:gap-3">
                         <button v-for="image in column" :key="image.id" type="button"
-                            class="group relative w-full overflow-hidden rounded-lg border border-white/10 text-left light:border-black/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                            class="group relative w-full overflow-hidden rounded-lg border border-gray-300/10 text-left light:border-black/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                             :aria-label="`View ${projectDetails[image.projectId].title} project details`"
                             @click="openProjectModal(image)">
                             <img :src="image.src" :alt="image.alt"
@@ -234,7 +234,7 @@ onMounted(() => {
                 class="fixed inset-0 z-[100] flex items-center justify-center light:bg-white/80 bg-black/80 p-4 backdrop-blur-sm"
                 role="presentation" @click.self="closeProjectModal" @keydown.esc.window="closeProjectModal">
                 <section
-                    class="relative grid max-h-[60vh] w-full max-w-5xl grid-cols-1 overflow-y-auto rounded-2xl border border-white/10 bg-[#0d0d0d] text-white light:border-black/10 light:bg-white light:text-black md:grid-cols-2"
+                    class="relative grid max-h-[60vh] w-full max-w-5xl grid-cols-1 overflow-y-auto rounded-2xl border border-gray-300/10 bg-[#0d0d0d] text-white light:border-black/10 light:bg-white light:text-black md:grid-cols-2"
                     role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
                     <img :src="selectedProject.image" :alt="selectedProject.alt"
                         class="aspect-[4/3] w-full object-cover md:aspect-auto md:h-full md:min-h-[36rem]">
@@ -264,7 +264,7 @@ onMounted(() => {
                                 Tech stack</h3>
                             <div class="mt-3 flex flex-wrap gap-2">
                                 <span v-for="stack in selectedProject.techStack" :key="stack"
-                                    class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/70 light:border-black/10 light:bg-black/5 light:text-black/70">
+                                    class="rounded-full border border-gray-300/10 bg-white/5 px-3 py-1 text-xs text-white/70 light:border-black/10 light:bg-black/5 light:text-black/70">
                                     {{ stack }}
                                 </span>
                             </div>

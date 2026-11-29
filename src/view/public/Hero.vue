@@ -145,7 +145,7 @@ onMounted(() => {
     <!-- Hero -->
     <section class="w-full px-1 mt-10 transition-colors duration-500">
         <main class="mx-auto max-w-5xl w-full">
-            <div class="flex items-center justify-between border-b border-white/10 light:border-black/10 py-3">
+            <div class="flex items-center justify-between border-b border-gray-300/10 light:border-black/10 py-3">
                 <span class="text-[12px] font-mono text-white/40 light:text-black/40">01 / HOME</span>
             </div>
 
@@ -168,16 +168,16 @@ onMounted(() => {
                     </p>
                     <div class="mt-6 flex flex-wrap gap-2">
                         <span v-for="skill in ['Front-end development', 'UI/UX', 'Visual design']" :key="skill"
-                            class="rounded-full border border-white/10 light:border-black/10 px-3 py-1.5 text-xs font-mono text-white/55 light:text-black/55">
+                            class="rounded-full border border-gray-300/10 light:border-black/10 px-3 py-1.5 text-xs font-mono text-white/55 light:text-black/55">
                             {{ skill }}
                         </span>
                     </div>
                 </div>
 
                 <div class="relative mx-auto w-full max-w-sm order-1">
-                    <div class="absolute -inset-2 rounded-xl border border-white/10 light:border-black/10"></div>
+                    <div class="absolute -inset-2 rounded-xl border border-gray-300/10 light:border-black/10"></div>
                     <div
-                        class="relative overflow-hidden rounded-lg border border-white/10 light:border-black/10 bg-[#0d0d0d] light:bg-white">
+                        class="relative overflow-hidden rounded-lg border border-gray-300/10 light:border-black/10 bg-[#0d0d0d] light:bg-white">
                         <img :src="developerImg" alt="Mark Jervin Villones, front-end developer"
                             class="aspect-[4/4.2] w-full object-cover grayscale hover:grayscale-0 transition duration-500" />
                         <div
@@ -192,7 +192,7 @@ onMounted(() => {
                 </div>
             </div>
 
-            <section aria-labelledby="approach-title" class="border-t border-white/10 light:border-black/10 py-7">
+            <section aria-labelledby="approach-title" class="border-t border-gray-300/10 light:border-black/10 py-7">
                 <div class="mb-4 flex items-end justify-between gap-4">
                     <div>
                         <p class="text-xs font-mono text-white/40 light:text-black/40">WHAT I BRING</p>
@@ -208,7 +208,7 @@ onMounted(() => {
                 </div>
                 <div class="grid md:grid-cols-3 gap-3">
                     <article v-for="item in highlights" :key="item.number"
-                        class="rounded-lg border border-white/10 light:border-black/10 bg-black light:bg-white p-4 md:p-5">
+                        class="rounded-lg border border-gray-300/10 light:border-black/10 bg-black light:bg-white p-4 md:p-5">
                         <p class="font-mono text-xs text-white/35 light:text-black/35">{{ item.number }}</p>
                         <h3 class="mt-4 font-Poppins text-sm font-medium text-white/80 light:text-black/80">
                             {{ item.title }}
@@ -221,13 +221,13 @@ onMounted(() => {
             </section>
 
             <section aria-label="Portfolio highlights"
-                class="grid grid-cols-2 md:grid-cols-4 border-t border-white/10 light:border-black/10 mb-8">
+                class="grid grid-cols-2 md:grid-cols-4 border-t border-gray-300/10 light:border-black/10 mb-8">
                 <div v-for="(stat, index) in stats" :key="stat.label"
-                    class="py-4 px-3 md:px-4 border-b md:border-b-0 border-white/10 light:border-black/10"
+                    class="py-4 px-3 md:px-4 border-b md:border-b-0 border-gray-300/10 light:border-black/10"
                     :class="index < stats.length - 1 ? 'md:border-r' : ''">
                     <p class="font-mono text-xl font-bold text-white/80 light:text-black/80">{{ stat.value }}</p>
                     <p class="mt-1 font-Poppins text-[11px] leading-5 text-white/40 light:text-black/50">{{ stat.label
-                    }}</p>
+                        }}</p>
                 </div>
             </section>
         </main>
@@ -275,7 +275,7 @@ onMounted(() => {
                  Right: stat cards
                 <div class="grid grid-cols-2">
                     <div v-for="stat in stats" :key="stat.label"
-                        class="bg-black/90 light:bg-white light:border-black/10 p-6 border-l border-b border-white/10">
+                        class="bg-black/90 light:bg-white light:border-black/10 p-6 border-l border-b border-gray-300/10">
                         <p class="text-md font-black font-mono text-gray-200 light:text-black">{{ stat.value }}
                         </p>
                         <p class="text-white/60 font-normal font-Poppins light:text-black/40 text-sm mt-1 ">{{
@@ -306,7 +306,7 @@ onMounted(() => {
                 class="mx-auto max-w-5xl w-full grid 2xl:grid-cols-3 md:grid-cols-3 grid-cols-1 pt-2 2xl:gap-4 gap-3.5">
                 <div ref="proj" v-for="pro in project" :key="pro.id">
                     <div
-                        class="p-6 grid grid-cols-1 gap-2.5 text-slate-100 light:text-gray-800 bg-black/90 border border-white/10 light:bg-white light:border-black/10 transition-colors duration-500 rounded-2xl h-full shadow-2xl shadow-black/60 light:shadow-gray-300/40 hover:-translate-y-2 transition-all duration-500">
+                        class="p-6 grid grid-cols-1 gap-2.5 text-slate-100 light:text-gray-800 bg-black/90 border border-gray-300/10 light:bg-white light:border-black/10 transition-colors duration-500 rounded-2xl h-full shadow-2xl shadow-black/60 light:shadow-gray-300/40 hover:-translate-y-2 transition-all duration-500">
                         <div class="flex items-start justify-start gap-4">
                             <img :src="pro.img" alt="" class="h-13 w-14 object-cover rounded-xl">
                             <div>
@@ -315,7 +315,7 @@ onMounted(() => {
                             </div>
                         </div>
                         <p class="text-sm font-Poppins leading-7 text-white/60 light:text-black/60 mt-5">{{ pro.par
-                            }}</p>
+                        }}</p>
                         <hr class="border-gray-200/10 light:border-gray-200/90">
 
                         <div
