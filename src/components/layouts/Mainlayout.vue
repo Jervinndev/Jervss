@@ -13,7 +13,7 @@ const toggleSidebar = () => {
 
 <template>
     <Header @toggle-sidebar="toggleSidebar" />
-    <section class="flex w-full h-screen light:bg-white/93 bg-black/93">
+    <section class="flex w-full h-screen light:bg-white/93 bg-black/95">
         <div class="2xl:pr-0 2xl:p-4 ">
             <Sidebar :isOpen="isSidebarOpen" @close="isSidebarOpen = false" />
         </div>

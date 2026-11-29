@@ -208,7 +208,7 @@ onMounted(() => {
                 </div>
                 <div class="grid md:grid-cols-3 gap-3">
                     <article v-for="item in highlights" :key="item.number"
-                        class="rounded-lg border border-white/10 light:border-black/10 bg-[#0d0d0d] light:bg-white p-4 md:p-5">
+                        class="rounded-lg border border-white/10 light:border-black/10 bg-black light:bg-white p-4 md:p-5">
                         <p class="font-mono text-xs text-white/35 light:text-black/35">{{ item.number }}</p>
                         <h3 class="mt-4 font-Poppins text-sm font-medium text-white/80 light:text-black/80">
                             {{ item.title }}
@@ -227,7 +227,7 @@ onMounted(() => {
                     :class="index < stats.length - 1 ? 'md:border-r' : ''">
                     <p class="font-mono text-xl font-bold text-white/80 light:text-black/80">{{ stat.value }}</p>
                     <p class="mt-1 font-Poppins text-[11px] leading-5 text-white/40 light:text-black/50">{{ stat.label
-                        }}</p>
+                    }}</p>
                 </div>
             </section>
         </main>
@@ -315,7 +315,7 @@ onMounted(() => {
                             </div>
                         </div>
                         <p class="text-sm font-Poppins leading-7 text-white/60 light:text-black/60 mt-5">{{ pro.par
-                        }}</p>
+                            }}</p>
                         <hr class="border-gray-200/10 light:border-gray-200/90">
 
                         <div
@@ -332,8 +332,8 @@ onMounted(() => {
         </div>
     </section>
 
-    <section ref="parathir" class=" w-auto h-fit p-2 light:bg-white">
-        <main class="mx-auto max-w-5xl py-3 2xl:px-3 px-1 pt-4 border border-white/5 light:bg-white rounded-lg">
+    <section ref="parathir" class=" w-auto h-fit p-2">
+        <main class="mx-auto max-w-5xl py-3 2xl:px-3 px-1 pt-4 rounded-lg">
             <div class="text-white/70 light:text-black flex items-center justify-between">
                 <h1 class="text-sm text-white/50 font-mono light:text-black/60">05 / SKILLS</h1>
                 <router-link to="/Skills"
