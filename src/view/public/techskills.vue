@@ -45,28 +45,30 @@ const Databases = ref([
                 <span class="text-[12px] font-mono text-white/40 light:text-black/40">05 / SKILLS</span>
             </div>
             <div class="mt-8">
-                <h1 class="font-Poppins light:text-black/50 text-white/50">Front End</h1>
+                <h1 class="font-Poppins text-sm light:text-black/50 text-white/70">Front End</h1>
                 <div class="grid 2xl:grid-cols-7 grid-cols-5 gap-2.5 w-fit text-gray-500 mt-2">
                     <div v-for="front in frontend" :key="front.id">
                         <div
                             class="relative group flex items-center justify-center gap-3 rounded-2xl text-[13px] text-center text-gray-300 light:text-black">
-                            <Icon :icon="front.icon" class="h-10 w-10 shrink-0 text-gray-500 hover:scale-120 transition"
+                            <Icon :icon="front.icon"
+                                class="h-10 w-10 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
                                 aria-hidden="true" />
                             <div
                                 class="absolute p-2 -top-15 translate-y-2 group-hover:translate-y-0 opacity-0 light:bg-black bg-white group-hover:scale-120 group-hover:opacity-100 transition-all duration-100">
-                                <h1 class="light:text-white/60 text-black/70">{{ front.skill }}</h1>
+                                <h1 class="light:text-white text-black/70">{{ front.skill }}</h1>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
             <div class="mt-6">
-                <h1 class="font-Poppins light:text-black/50 text-white/50">Back End</h1>
+                <h1 class="font-Poppins text-sm light:text-black/50 text-white/70">Back End</h1>
                 <div class="grid 2xl:grid-cols-7 grid-cols-5 gap-2.5 w-fit text-gray-500 mt-2">
                     <div v-for="Back in Backend" :key="Back.id">
                         <div
                             class="relative group flex items-center justify-center gap-3 rounded-2xl text-[13px] text-center text-gray-300 light:text-black">
-                            <Icon :icon="Back.icon" class="h-10 w-10 shrink-0 text-gray-500 hover:scale-120 transition"
+                            <Icon :icon="Back.icon"
+                                class="h-10 w-10 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
                                 aria-hidden="true" />
                             <div
                                 class="absolute p-2 -top-15 translate-y-2 group-hover:translate-y-0 opacity-0 light:bg-black bg-white group-hover:scale-120 group-hover:opacity-100 transition-all duration-100">
@@ -77,12 +79,13 @@ const Databases = ref([
                 </div>
             </div>
             <div class="mt-6">
-                <h1 class="font-Poppins light:text-black/50 text-white/50">Database</h1>
+                <h1 class="font-Poppins text-sm light:text-black/50 text-white/70">Database</h1>
                 <div class="grid 2xl:grid-cols-7 grid-cols-5 gap-2.5 w-fit text-gray-500 mt-2">
                     <div v-for="data in Databases" :key="data.id">
                         <div
                             class="relative group flex items-center justify-center gap-3 rounded-2xl text-[13px] text-center text-gray-300 light:text-black">
-                            <Icon :icon="data.icon" class="h-10 w-10 shrink-0 text-gray-500 hover:scale-120 transition"
+                            <Icon :icon="data.icon"
+                                class="h-10 w-10 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
                                 aria-hidden="true" />
                             <div
                                 class="absolute p-2 -top-15 translate-y-2 group-hover:translate-y-0 opacity-0 light:bg-black bg-white group-hover:scale-120 group-hover:opacity-100 transition-all duration-100">

@@ -24,6 +24,12 @@ const stats = [
     { value: '100%', label: 'Attention to detail' },
 ]
 
+const highlights = [
+    { number: '01', title: 'Thoughtful design', description: 'Clear layouts and considered details make every screen feel easy to use.' },
+    { number: '02', title: 'Front-end craft', description: 'Responsive, interactive experiences built with modern front-end tools.' },
+    { number: '03', title: 'Always learning', description: 'Each project is a chance to improve, experiment, and build with more care.' },
+]
+
 const project = ref([
     {
         id: 1,
@@ -185,6 +191,34 @@ onMounted(() => {
                     </div>
                 </div>
             </div>
+
+            <section aria-labelledby="approach-title" class="border-t border-white/10 light:border-black/10 py-7">
+                <div class="mb-4 flex items-end justify-between gap-4">
+                    <div>
+                        <p class="text-xs font-mono text-white/40 light:text-black/40">WHAT I BRING</p>
+                        <h2 id="approach-title"
+                            class="mt-1 font-Poppins text-lg font-medium text-white/80 light:text-black/80">
+                            My approach
+                        </h2>
+                    </div>
+                    <router-link to="/whatido"
+                        class="shrink-0 text-[11px] font-mono text-white/50 hover:text-white light:text-black/50 light:hover:text-black transition-colors">
+                        EXPLORE SERVICES ↗
+                    </router-link>
+                </div>
+                <div class="grid md:grid-cols-3 gap-3">
+                    <article v-for="item in highlights" :key="item.number"
+                        class="rounded-lg border border-white/10 light:border-black/10 bg-[#0d0d0d] light:bg-white p-4 md:p-5">
+                        <p class="font-mono text-xs text-white/35 light:text-black/35">{{ item.number }}</p>
+                        <h3 class="mt-4 font-Poppins text-sm font-medium text-white/80 light:text-black/80">
+                            {{ item.title }}
+                        </h3>
+                        <p class="mt-2 font-Poppins text-xs leading-6 text-white/45 light:text-black/55">
+                            {{ item.description }}
+                        </p>
+                    </article>
+                </div>
+            </section>
 
             <section aria-label="Portfolio highlights"
                 class="grid grid-cols-2 md:grid-cols-4 border-t border-white/10 light:border-black/10 mb-8">
