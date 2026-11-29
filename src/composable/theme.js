@@ -2,6 +2,8 @@ import { ref } from 'vue'
 
 const themeMode = ref('light')
 const isLight = ref(false)
+let initialized = false
+let systemMediaQuery = null
 
 export function useTheme() {
     const applyVisual = (mode) => {
@@ -64,11 +66,15 @@ export function useTheme() {
     const setSystem = (e) => runTransition('system', e)
 
     const initTheme = () => {
+        if (initialized) return
+        initialized = true
+
         const saved = localStorage.getItem('theme') || 'dark'
         themeMode.value = saved
         applyVisual(saved)
 
-        window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', () => {
+        systemMediaQuery = window.matchMedia('(prefers-color-scheme: light)')
+        systemMediaQuery.addEventListener('change', () => {
             if (themeMode.value === 'system') applyVisual('system')
         })
     }

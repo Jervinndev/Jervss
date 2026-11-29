@@ -15,7 +15,7 @@ defineProps({
 
 const emit = defineEmits(['close'])
 
-const { themeMode, setDark, setLight, setSystem } = useTheme()
+const { themeMode, isLight, setDark, setLight, setSystem } = useTheme()
 const { isMuted, toggleMute } = useSound()
 const isDesktop = useMediaQuery('(min-width: 640px)')
 
@@ -39,26 +39,32 @@ const overlay = ref(null);
                                 class="font-black font-mono light:text-black text-white">Jervss</router-link>
                             <div
                                 class="p-0.5 rounded-4xl flex items-center justify-center gap-0.5 light:bg-gray-100 bg-black">
-                                <button type="button" @click="setDark" :aria-pressed="themeMode === 'dark'"
+                                <button type="button" @click.stop="setDark" :aria-pressed="themeMode === 'dark'"
                                     aria-label="Dark theme"
-                                    :class="themeMode === 'dark' ? 'bg-white/10 text-white/30 border-white/5' : 'bg-transparent text-white/60 border-transparent light:text-black/50'"
+                                    :class="themeMode === 'dark'
+                                        ? (isLight ? 'bg-black text-white border-black/10' : 'bg-white/10 text-white border-white/10')
+                                        : (isLight ? 'bg-transparent text-black/50 border-transparent' : 'bg-transparent text-white/60 border-transparent')"
                                     class="border p-1.5 rounded-4xl transition-colors">
                                     <Moon size="16" />
                                 </button>
-                                <button type="button" @click="setLight" :aria-pressed="themeMode === 'light'"
+                                <button type="button" @click.stop="setLight" :aria-pressed="themeMode === 'light'"
                                     aria-label="Light theme"
-                                    :class="themeMode === 'light' ? 'bg-white text-black border-white' : 'bg-transparent text-white/60 border-transparent light:text-black/50'"
+                                    :class="themeMode === 'light'
+                                        ? (isLight ? 'bg-black text-white border-black' : 'bg-white text-black border-white')
+                                        : (isLight ? 'bg-transparent text-black/50 border-transparent' : 'bg-transparent text-white/60 border-transparent')"
                                     class="border p-1.5 rounded-4xl transition-colors">
                                     <Sun size="16" />
                                 </button>
-                                <button type="button" @click="setSystem" :aria-pressed="themeMode === 'system'"
+                                <button type="button" @click.stop="setSystem" :aria-pressed="themeMode === 'system'"
                                     aria-label="System theme"
-                                    :class="themeMode === 'system' ? 'bg-white/10 text-white/30 border-white/5' : 'bg-transparent text-white/60 border-transparent light:text-black/50'"
+                                    :class="themeMode === 'system'
+                                        ? (isLight ? 'bg-black text-white border-black/10' : 'bg-white/10 text-white border-white/10')
+                                        : (isLight ? 'bg-transparent text-black/50 border-transparent' : 'bg-transparent text-white/60 border-transparent')"
                                     class="border p-1.5 rounded-4xl transition-colors">
                                     <Laptop2 size="16" />
                                 </button>
                             </div>
-                            <div @click="toggleMute"
+                            <div @click.stop="toggleMute"
                                 class="light:bg-white bg-white/10 border border-white/10 light:border-black/10 p-1.5 rounded-4xl">
                                 <Volume1 v-if="!isMuted" :size="16" />
                                 <VolumeX v-else :size="16" />

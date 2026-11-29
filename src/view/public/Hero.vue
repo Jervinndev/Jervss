@@ -8,11 +8,6 @@ import developerImg from '/src/assets/Marksss.png'
 import img1 from '/src/assets/logo - Copy - Copy.png'
 import img2 from '/src/assets/628313668_1630552038265675_735309556789731096_n.jpg'
 import img3 from '/src/assets/494642475_122133077852783934_881460682553165933_n.jpg'
-import islanderProject from '/src/assets/Screenshot 2026-05-01 201959.png'
-import sarahKeykProject from '/src/assets/Screenshot 2026-05-18 191618.png'
-import beginHubProject from '/src/assets/Screenshot 2026-06-10 220301.png'
-import botikaProject from '/src/assets/Screenshot 2026-07-05 181319.png'
-import botechkaProject from '/src/assets/screencapture-botechka-vercel-app-2026-11-26-13_48_33.png'
 import { Icon } from '@iconify/vue';
 import Footer from '../../components/Footer.vue'
 
@@ -21,12 +16,6 @@ const parathir = ref(null)
 const active = ref('Gamer')
 const currentImg = computed(() => tabs.find(t => t.label === active.value)?.img)
 const proj = ref([])
-
-const highlights = [
-    { number: '01', title: 'Thoughtful design', description: 'Clear layouts and considered details make every screen feel easy to use.' },
-    { number: '02', title: 'Front-end craft', description: 'Responsive, interactive experiences built with modern front-end tools.' },
-    { number: '03', title: 'Always learning', description: 'Each project is a chance to improve, experiment, and build with more care.' },
-]
 
 const stats = [
     { value: '2+', label: 'Years learning & building' },
@@ -71,24 +60,6 @@ const project = ref([
     }
 ])
 
-const projectGallery = [
-    [
-        { id: 'beginhub', src: beginHubProject, alt: 'BeginHub project screenshot' },
-        { id: 'islander', src: islanderProject, alt: 'Halamanerong Islander project screenshot' },
-    ],
-    [
-        { id: 'sarah-keyk', src: sarahKeykProject, alt: 'Sarah Keyk project screenshot' },
-        { id: 'botika', src: botikaProject, alt: 'Botikangwapo project screenshot' },
-        { id: 'beginhub-2', src: beginHubProject, alt: 'BeginHub project screenshot' },
-    ],
-    [
-        { id: 'botechka', src: botechkaProject, alt: 'BoteChka project screenshot' },
-        { id: 'islander-2', src: islanderProject, alt: 'Halamanerong Islander project screenshot' },
-        { id: 'sarah-keyk-2', src: sarahKeykProject, alt: 'Sarah Keyk project screenshot' },
-        { id: 'botika-2', src: botikaProject, alt: 'Botikangwapo project screenshot' },
-    ],
-]
-
 const tabs = [
     { icon: Gamepad2, label: 'Gamer', img: gamerImg },
     { icon: Component, label: 'Designer', img: designerImg },
@@ -101,34 +72,6 @@ const tabs = [
 //     { value: "7", label: "Tools & technologies" },
 //     { value: "100%", label: "Dedication to detail" },
 // ];
-
-const services = [
-    {
-        id: 1,
-        title: "Wed Design",
-        description: "I create clean, responsive website layouts that make your brand easy to recognize and your content easy to explore."
-    },
-    {
-        id: 2,
-        title: "Grapich Designer",
-        description: "I create eye-catching graphics and visual assets that help communicate your message and strengthen your brand."
-    },
-    {
-        id: 3,
-        title: "Wed Development",
-        description: "I build responsive, interactive websites with modern front-end technologies and a focus on usability."
-    },
-    {
-        id: 4,
-        title: "Custome Software",
-        description: "I develop software tailored to your needs, helping simplify tasks and solve specific business problems."
-    },
-    {
-        id: 5,
-        title: "UI/UX Design",
-        description: "I design intuitive interfaces and clear user flows to make digital products simple and enjoyable to use."
-    }
-];
 
 const skillsinfo = ref([
     { id: 1, skill: 'Html', icon: 'icomoon-free:html-five' },
@@ -209,13 +152,13 @@ onMounted(() => {
                     </h1>
                     <p
                         class="mt-5 max-w-2xl font-Poppins text-sm md:text-base leading-7 text-white/55 light:text-black/60">
-                        I’m Mark Jervin Villones, a front-end developer from Binangonan, Rizal. I turn ideas into clean,
-                        responsive websites that are easy to explore and enjoyable to use.
+                        I’m Mark Jervin Villones, a front-end developer passionate about turning ideas into clear,
+                        responsive, and engaging digital experiences.
                     </p>
                     <p
                         class="mt-3 max-w-2xl font-Poppins text-sm md:text-base leading-7 text-white/55 light:text-black/60">
-                        I care about thoughtful UI/UX, maintainable code, and the small details that bring an interface
-                        together. I’m always learning, building, and looking for ways to make my next project better.
+                        My work combines thoughtful UI/UX, modern front-end tools, and close attention to detail.
+                        I’m always learning and building better ways to make every interface feel simple and purposeful.
                     </p>
                     <div class="mt-6 flex flex-wrap gap-2">
                         <span v-for="skill in ['Front-end development', 'UI/UX', 'Visual design']" :key="skill"
@@ -242,32 +185,6 @@ onMounted(() => {
                     </div>
                 </div>
             </div>
-
-            <section aria-labelledby="approach-title" class="border-t border-white/10 light:border-black/10 py-7">
-                <div class="mb-4 flex items-end justify-between gap-4">
-                    <div>
-                        <p class="text-xs font-mono text-white/40 light:text-black/40">WHAT I BRING</p>
-                        <h2 id="approach-title"
-                            class="mt-1 font-Poppins text-lg font-medium text-white/80 light:text-black/80">
-                            My approach
-                        </h2>
-                    </div>
-                    <router-link to="/whatido"
-                        class="shrink-0 text-[11px] font-mono text-white/50 hover:text-white light:text-black/50 light:hover:text-black transition-colors">
-                        EXPLORE SERVICES ↗
-                    </router-link>
-                </div>
-                <div class="grid md:grid-cols-3 gap-3">
-                    <article v-for="item in highlights" :key="item.number"
-                        class="rounded-lg border border-white/10 light:border-black/10 bg-[#0d0d0d] light:bg-white p-4 md:p-5">
-                        <p class="font-mono text-xs text-white/35 light:text-black/35">{{ item.number }}</p>
-                        <h3 class="mt-4 font-Poppins text-sm font-medium text-white/80 light:text-black/80">{{
-                            item.title }}</h3>
-                        <p class="mt-2 font-Poppins text-xs leading-6 text-white/45 light:text-black/55">{{
-                            item.description }}</p>
-                    </article>
-                </div>
-            </section>
 
             <section aria-label="Portfolio highlights"
                 class="grid grid-cols-2 md:grid-cols-4 border-t border-white/10 light:border-black/10 mb-8">
@@ -375,60 +292,6 @@ onMounted(() => {
                             </a>
                             <p class="text-xs font-space-mono text-white/50 light:text-slate-950/40">{{ pro.year }} </p>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="w-full px-2 md:px-6">
-        <div class="mx-auto max-w-5xl w-full border-t border-white/10 light:border-black/10 mt-7 pt-6">
-            <div class="mb-4 flex items-end justify-between gap-4">
-                <div>
-                    <p class="text-xs font-mono text-white/40 light:text-black/40">PROJECT ARCHIVE</p>
-                    <h2 class="mt-1 font-Poppins text-lg font-medium text-white/80 light:text-black/80">Selected screens
-                    </h2>
-                </div>
-                <router-link to="/projects"
-                    class="text-[11px] font-mono text-white/50 hover:text-white light:text-black/50 light:hover:text-black transition-colors">
-                    VIEW ALL PROJECTS ↗
-                </router-link>
-            </div>
-            <div class="grid grid-cols-3 md:grid-cols-3 gap-2 sm:gap-3">
-                <div v-for="(column, columnIndex) in projectGallery" :key="columnIndex"
-                    class="flex flex-col gap-2 sm:gap-3">
-                    <img v-for="image in column" :key="image.id" :src="image.src" :alt="image.alt"
-                        class="w-full aspect-[4/3] object-cover grayscale hover:grayscale-0 transition duration-500 rounded-lg border border-white/10 light:border-black/10">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section ref="parasec">
-        <div class="w-full flex items-center justify-center flex-col mt-10">
-            <div
-                class="mx-auto max-w-5xl w-full py-3 2xl:px-3 px-1 flex items-center justify-between transition-colors duration-500">
-                <h1 class="text-sm text-white/50 font-mono light:text-black/60">04 / SERVICES</h1>
-                <router-link to="/whatido"
-                    class="flex items-center justify-center gap-1 text-[12px] font-normal font-mono text-white/70 light:text-black/70">
-                    VIEW ALL
-                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor"
-                        class="bi bi-arrow-right" viewBox="0 0 16 16">
-                        <path fill-rule="evenodd"
-                            d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
-                    </svg>
-                </router-link>
-            </div>
-            <div
-                class="mx-auto max-w-5xl w-full py-3 2xl:px-3 px-1 flex flex-col items-center justify-between transition-colors duration-500">
-                <div v-for="service in services" :key="service.id"
-                    class="flex items-start justify-start gap-4 border-b light:border-black/10 border-white/10 p-4 w-full">
-                    <h1 class="font-mono text-white light:text-black/60">{{ String(service.id).padStart(2, '0') }}</h1>
-                    <div>
-                        <h1 class="font-medium text-white/90 light:text-black">{{ service.title }}</h1>
-                        <p class="font-Poppins 2xl:text-[16px] text-sm text-white/60 light:text-black/60 mt-1.5">
-                            {{ service.description }}
-                        </p>
                     </div>
                 </div>
             </div>
