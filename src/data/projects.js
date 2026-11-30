@@ -1,14 +1,14 @@
-import islanderProject from '../assets/Screenshot 2026-05-01 201959.png'
-import sarahKeykProject from '../assets/Screenshot 2026-05-18 191618.png'
-import beginHubProject from '../assets/Screenshot 2026-06-10 220301.png'
-import botechkaProject from '../assets/screencapture-botechka-vercel-app-2026-11-26-13_48_33.png'
+import islanderProject from '../assets/Frame 1.png'
+import sarahKeykProject from '../assets/Frame 96.png'
+import herbandangel from '../assets/herbandangel1.png'
+import botechkaProject from '../assets/Frame 97.png'
 
 export const selectedProjects = [
     {
-        id: 'beginhub',
-        title: 'BeginHub',
+        id: 'Herb And Angel',
+        title: 'Herb And Angel',
         category: 'Learning platform',
-        image: beginHubProject,
+        image: herbandangel,
         alt: 'BeginHub learning platform homepage',
         purpose: 'An online certification platform for beginners to build knowledge and showcase their skills.',
         visitUrl: 'https://beginhub.vercel.app',
@@ -28,7 +28,7 @@ export const selectedProjects = [
         image: sarahKeykProject,
         alt: 'Sarah Keyk digital marketing website',
         purpose: 'A digital marketing showcase designed to improve brand visibility and engagement.',
-        visitUrl: 'https://botikangwapo.github.io/SarahKeyk',
+        visitUrl: 'https://frabjous-bubblegum-845540.netlify.app/',
         sourceUrl: 'https://github.com/Jervinndev/SarahKeyk',
         techStack: ['HTML', 'CSS', 'JavaScript'],
         steps: [
@@ -45,6 +45,8 @@ export const selectedProjects = [
         image: islanderProject,
         alt: 'Halamanerong Islander project homepage',
         purpose: 'A digital platform that presents artisanal plant collections and helps grow the brand online.',
+        visitUrl: 'https://www.figma.com/proto/SykI9tZML9DyfVwV8d8D4V/Halamanerong-Islander?node-id=3-61&t=vCeAfQDSeC8Qt573-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A61',
+        sourceUrl: 'https://github.com/Jervinndev/SarahKeyk',
         techStack: ['HTML', 'CSS', 'JavaScript'],
         steps: [
             'Organize the plant collection and decide how visitors will browse it.',
