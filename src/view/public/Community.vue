@@ -1,7 +1,7 @@
 <template>
     <section class="w-full px-1 mt-10">
         <div class="mx-auto max-w-5xl w-full">
-            <div class="flex items-center justify-between border-b border-white/10 light:border-black/10 py-3">
+            <div class="flex items-center justify-between py-3">
                 <router-link to="/hero"
                     class="text-[12px] font-mono text-white/60 hover:text-white light:text-black/60 light:hover:text-black transition-colors">
                     BACK TO HOME

@@ -1,15 +1,13 @@
 <script setup>
 import { ref, onMounted, computed } from 'vue';
 import gsap from 'gsap';
-import { Globe, Gamepad2, Component, Code, Handshake } from '@lucide/vue';
+import { Globe, Gamepad2, Component, Code, ExternalLink, Handshake } from '@lucide/vue';
 import designerImg from '/src/assets/Markdesigner.png'
 import gamerImg from '/src/assets/Markgamerss.png'
 import developerImg from '/src/assets/Marksss.png'
-import img1 from '/src/assets/logo - Copy - Copy.png'
-import img2 from '/src/assets/628313668_1630552038265675_735309556789731096_n.jpg'
-import img3 from '/src/assets/494642475_122133077852783934_881460682553165933_n.jpg'
 import { Icon } from '@iconify/vue';
 import Footer from '../../components/Footer.vue'
+import { selectedProjects } from '../../data/projects.js'
 
 const parasec = ref(null)
 const parathir = ref(null)
@@ -29,42 +27,6 @@ const highlights = [
     { number: '02', title: 'Front-end craft', description: 'Responsive, interactive experiences built with modern front-end tools.' },
     { number: '03', title: 'Always learning', description: 'Each project is a chance to improve, experiment, and build with more care.' },
 ]
-
-const project = ref([
-    {
-        id: 1,
-        title: "Web App",
-        img: img1,
-        sub: "Herb And Angel",
-        par: "Online certification platform for beginners students and to showcase your knwolegde and soft skills.",
-        year: "2025",
-        view: Globe,
-        link: "https://beginhub.vercel.app",
-        svgs: 'move-up-right.svg'
-    },
-    {
-        id: 2,
-        title: " Static Web App",
-        img: img2,
-        sub: "Sarah Keyk",
-        par: "A digital marketing showcase designed to boost brand visibility and engagement through a visually appealing online.",
-        year: "2025",
-        view: Globe,
-        link: "https://botikangwapo.github.io/SarahKeyk",
-        svgs: 'move-up-right.svg'
-    },
-    {
-        id: 3,
-        title: "Static Web App",
-        img: img3,
-        sub: "Halamanerong Islander",
-        par: "An immersive digital platform designed to highlight artisanal plant collections, optimized for brand growth.",
-        year: "2025",
-        view: Globe,
-        link: "#",
-        svgs: 'move-up-right.svg'
-    }
-])
 
 const tabs = [
     { icon: Gamepad2, label: 'Gamer', img: gamerImg },
@@ -143,13 +105,13 @@ onMounted(() => {
 
 <template>
     <!-- Hero -->
-    <section class="w-full px-1 mt-10 transition-colors duration-500">
-        <main class="mx-auto max-w-5xl w-full">
-            <div class="flex items-center justify-between border-b border-gray-300/10 light:border-black/10 py-3">
+    <section class="w-full px-3 mt-10 transition-colors duration-500">
+        <main class="mx-auto max-w-5xl w-full pt-2">
+            <div class="flex items-center justify-between">
                 <span class="text-[12px] font-mono text-white/40 light:text-black/40">01 / HOME</span>
             </div>
 
-            <div class="grid md:grid-cols-[1.2fr_0.8fr] gap-8 md:gap-10 items-center py-8 md:py-10">
+            <div class="grid md:grid-cols-[1.2fr_0.8fr] gap-8 md:gap-10 items-center py-4 md:py-10">
                 <div class="2xl:order-1 order-2">
                     <p class="text-xs font-mono tracking-widest text-white/40 light:text-black/40">GET TO KNOW ME</p>
                     <h1
@@ -287,13 +249,20 @@ onMounted(() => {
     </section> -->
 
     <!-- Project -->
-    <section class="flex items-center justify-center w-full transition-colors duration-500 px-2 md:px-6">
+    <section class="flex items-center justify-center w-full transition-colors duration-500 px-3 md:px-6">
         <div class="w-full flex items-center justify-center flex-col mt-4">
             <div
-                class="mx-auto max-w-5xl w-full py-3 2xl:px-3 flex items-center justify-between transition-colors duration-500">
-                <h1 class="text-sm text-white/50 font-mono light:text-black/60">03 / PROJECT</h1>
+                class="mx-auto max-w-5xl w-full mb-5 py-3 2xl:px-3 flex items-center justify-between border-b border-white/10 light:border-black/10 transition-colors duration-500">
+                <div>
+                    <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-300 light:text-lime-800">
+                        Curated work
+                    </p>
+                    <h2 class="mt-1 font-Poppins text-lg font-medium text-white light:text-black">
+                        Most selected
+                    </h2>
+                </div>
                 <router-link to="/projects"
-                    class="flex items-center justify-center gap-1 text-[12px] font-normal font-mono text-white/70 light:text-black/70">
+                    class="flex items-center gap-1 font-mono text-[11px] text-white/60 transition-colors hover:text-lime-300 light:text-black/60 light:hover:text-lime-800">
                     VIEW ALL
                     <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor"
                         class="bi bi-arrow-right" viewBox="0 0 16 16">
@@ -304,36 +273,47 @@ onMounted(() => {
             </div>
             <div
                 class="mx-auto max-w-5xl w-full grid 2xl:grid-cols-3 md:grid-cols-3 grid-cols-1 pt-2 2xl:gap-4 gap-3.5">
-                <div ref="proj" v-for="pro in project" :key="pro.id">
-                    <div
-                        class="p-6 grid grid-cols-1 gap-2.5 text-slate-100 light:text-gray-800 bg-black/90 border border-gray-300/10 light:bg-white light:border-black/10 transition-colors duration-500 rounded-2xl h-full shadow-2xl shadow-black/60 light:shadow-gray-300/40 hover:-translate-y-2 transition-all duration-500">
-                        <div class="flex items-start justify-start gap-4">
-                            <img :src="pro.img" alt="" class="h-13 w-14 object-cover rounded-xl">
-                            <div>
-                                <h2 class="font-bold font-mono text-white/90 light:text-black/70">{{ pro.sub }}</h2>
-                                <h1 class="text-xs font-Poppins text-white/50 light:text-black/50">{{ pro.title }}</h1>
-                            </div>
-                        </div>
-                        <p class="text-sm font-Poppins leading-7 text-white/60 light:text-black/60 mt-5">{{ pro.par
-                        }}</p>
-                        <hr class="border-gray-200/10 light:border-gray-200/90">
-
-                        <div
-                            class="flex items-center justify-between gap-4 light:border-gray-200/50 transition-colors duration-500">
-                            <a :href="pro.link" target="_blank"
-                                class="text-xs light:hover:text-white/80 hover:text-black/80 transition-colors flex items-center gap-1 bg-black text-black light:bg-white light:text-white p-2 rounded-2xl border border-gray-200/10 light:border-gray-200/90">
-                                <component :is="pro.view" class="w-5 h-5 light:text-black text-white" />
+                <article ref="proj" v-for="(data, index) in selectedProjects" :key="data.id"
+                    class="group border border-white/10 light:border-black/10">
+                    <router-link to="/projects"
+                        class="relative block w-full overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime-300"
+                        :aria-label="`View ${data.title} project details`">
+                        <img :src="data.image" :alt="data.alt"
+                            class="aspect-[16/10] w-full object-cover transition duration-700 group-hover:scale-[1.025] grayscale-100 group-hover:grayscale-0">
+                        <span
+                            class="absolute bottom-2 left-2 bg-black/70 px-2 py-1 font-mono text-[10px] text-white/80">
+                            0{{ index + 1 }} / SELECTED
+                        </span>
+                    </router-link>
+                    <div class="pt-4 p-4">
+                        <p class="font-mono text-[10px] uppercase tracking-[0.15em] text-lime-300 light:text-lime-800">
+                            {{ data.category }}
+                        </p>
+                        <h2 class="mt-2 font-Poppins text-xl font-medium text-white light:text-black">
+                            {{ data.title }}
+                        </h2>
+                        <p class="mt-2 min-h-[4.5rem] text-sm leading-6 text-white/45 light:text-black/55">
+                            {{ data.purpose }}
+                        </p>
+                        <div class="mt-4 flex items-center gap-4">
+                            <router-link to="/projects"
+                                class="font-mono text-[11px] text-white/55 transition-colors hover:text-lime-300 light:text-black/55 light:hover:text-lime-800">
+                                Project details
+                            </router-link>
+                            <a v-if="data.visitUrl" :href="data.visitUrl" target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center gap-1 font-mono text-[11px] text-white/40 transition-colors hover:text-white light:text-black/45 light:hover:text-black">
+                                <Globe :size="13" />
+                                Live
                             </a>
-                            <p class="text-xs font-space-mono text-white/50 light:text-slate-950/40">{{ pro.year }} </p>
                         </div>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
     </section>
 
     <section ref="parathir" class=" w-auto h-fit p-2">
-        <main class="mx-auto max-w-5xl py-3 2xl:px-3 px-1 pt-4 rounded-lg">
+        <main class="mx-auto max-w-5xl py-3 2xl:px-3 px-3 pt-4 rounded-lg">
             <div class="text-white/70 light:text-black flex items-center justify-between">
                 <h1 class="text-sm text-white/50 font-mono light:text-black/60">05 / SKILLS</h1>
                 <router-link to="/Skills"
@@ -352,7 +332,7 @@ onMounted(() => {
                         <div
                             class="relative group flex items-center justify-center gap-3 rounded-2xl text-[13px] text-center text-gray-300 light:text-black">
                             <Icon :icon="front.icon"
-                                class="h-10 w-10 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
+                                class="2xl:h-10 h-8 2xl:w-10 w-8 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
                                 aria-hidden="true" />
                             <div
                                 class="absolute p-2 -top-15 translate-y-2 group-hover:translate-y-0 opacity-0 light:bg-black bg-white group-hover:scale-120 group-hover:opacity-100 transition-all duration-100">
@@ -369,7 +349,7 @@ onMounted(() => {
                         <div
                             class="relative group flex items-center justify-center gap-3 rounded-2xl text-[13px] text-center text-gray-300 light:text-black">
                             <Icon :icon="Back.icon"
-                                class="h-10 w-10 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
+                                class="2xl:h-10 h-8 2xl:w-10 w-8 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
                                 aria-hidden="true" />
                             <div
                                 class="absolute p-2 -top-15 translate-y-2 group-hover:translate-y-0 opacity-0 light:bg-black bg-white group-hover:scale-120 group-hover:opacity-100 transition-all duration-100">
@@ -386,7 +366,7 @@ onMounted(() => {
                         <div
                             class="relative group flex items-center justify-center gap-3 rounded-2xl text-[13px] text-center text-gray-300 light:text-black">
                             <Icon :icon="data.icon"
-                                class="h-10 w-10 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
+                                class="2xl:h-10 h-8 2xl:w-10 w-8 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
                                 aria-hidden="true" />
                             <div
                                 class="absolute p-2 -top-15 translate-y-2 group-hover:translate-y-0 opacity-0 light:bg-black bg-white group-hover:scale-120 group-hover:opacity-100 transition-all duration-100">

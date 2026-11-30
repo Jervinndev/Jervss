@@ -1,7 +1,7 @@
 <script setup>
 import { ref } from 'vue';
 import { useMediaQuery } from '@vueuse/core';
-import { House, Info, FolderKanban, PhoneLog, Icon, SquareKanbanPlus, Layers, Bot } from '@lucide/vue';
+import { House, Info, FolderKanban, PhoneLog, Icon, SquareKanbanPlus, Layers, Bot, Code } from '@lucide/vue';
 import { useTheme } from '../composable/theme.js';
 import { Moon, Sun, Laptop2, Volume1, VolumeX } from '@lucide/vue';
 import { useSound } from '../composable/sound.js';
@@ -100,7 +100,7 @@ const overlay = ref(null);
                                 <router-link to="/Skills" @click="emit('close')"
                                     class="flex items-center gap-3 p-2 w-full hover:bg-white/10 light:hover:bg-gray-100 rounded-md hover:text-gray-300 hover:light:text-black"
                                     active-class="bg-white/10 light:bg-gray-100 light:text-black text-gray-300">
-                                    <FolderKanban size="20" />
+                                    <Code size="20" />
                                     <p>Skills</p>
                                 </router-link>
                                 <router-link to="/collaboration" @click="emit('close')"

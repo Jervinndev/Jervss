@@ -1,8 +1,15 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue';
-import { Menu } from '@lucide/vue';
+import { Menu, X } from '@lucide/vue';
 
 const emit = defineEmits(['toggle-sidebar']);
+
+const props = defineProps({
+    isSidebarOpen: {
+        type: Boolean,
+        required: true
+    }
+})
 
 const isScrolled = ref(false);
 
@@ -28,7 +35,12 @@ onUnmounted(() => {
             :class="isScrolled ? 'border-b light:border-black/10 border-white/10' : 'border-b border-transparent'">
             <div class="flex items-center justify-between">
                 <h1 class="text-lg font-bold font-mono light:text-black text-white">JV</h1>
-                <Menu @click="emit('toggle-sidebar')" class="light:text-black text-white cursor-pointer" />
+                <button type="button" @click="emit('toggle-sidebar')"
+                    :aria-label="props.isSidebarOpen ? 'Close menu' : 'Open menu'" :aria-expanded="props.isSidebarOpen"
+                    class="rounded-md p-1 text-white transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white light:text-black light:hover:bg-black/5 light:focus-visible:outline-black">
+                    <X v-if="props.isSidebarOpen" :size="18" />
+                    <Menu v-else :size="18" />
+                </button>
             </div>
         </header>
     </section>

@@ -53,9 +53,9 @@ async function handleSubmit() {
 
 
 <template>
-    <section id="contact" class="text-white w-full px-1 py-6 mt-10">
+    <section id="contact" class="text-white w-full px-3 py-6 mt-6">
         <div class=" max-w-5xl mx-auto">
-            <div class="flex items-center justify-between border-b border-white/10 light:border-black/10 py-3 mb-6">
+            <div class="flex items-center justify-between py-3 mb-6">
                 <router-link to="/hero"
                     class="text-[12px] font-mono text-white/60 hover:text-white light:text-black/60 light:hover:text-black transition-colors">
                     BACK TO HOME
