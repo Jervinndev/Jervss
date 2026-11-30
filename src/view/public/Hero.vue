@@ -8,6 +8,7 @@ import developerImg from '/src/assets/Marksss.png'
 import { Icon } from '@iconify/vue';
 import Footer from '../../components/Footer.vue'
 import { selectedProjects } from '../../data/projects.js'
+import { skillGroups } from '../../data/skills.js'
 
 const parasec = ref(null)
 const parathir = ref(null)
@@ -18,7 +19,7 @@ const proj = ref([])
 const stats = [
     { value: '2+', label: 'Years learning & building' },
     { value: '10+', label: 'Projects completed' },
-    { value: '7', label: 'Tools & technologies' },
+    { value: '10', label: 'Tools & technologies' },
     { value: '100%', label: 'Attention to detail' },
 ]
 
@@ -40,34 +41,6 @@ const tabs = [
 //     { value: "7", label: "Tools & technologies" },
 //     { value: "100%", label: "Dedication to detail" },
 // ];
-
-const skillsinfo = ref([
-    { id: 1, skill: 'Html', icon: 'icomoon-free:html-five' },
-    { id: 2, skill: 'Css', icon: 'flowbite:css-solid' },
-    { id: 3, skill: 'Js', icon: 'cib:js' },
-    { id: 4, skill: 'Tailwind', icon: 'file-icons:tailwind' },
-    { id: 5, skill: 'Bootstrap', icon: 'bi:bootstrap-fill' },
-    { id: 6, skill: 'Vue.js', icon: 'akar-icons:vue-fill' },
-    { id: 7, skill: 'Figma', icon: 'basil:figma-outline' },
-])
-
-const frontend = ref([
-    { id: 1, skill: 'Html', icon: 'icomoon-free:html-five' },
-    { id: 2, skill: 'Css', icon: 'flowbite:css-solid' },
-    { id: 3, skill: 'Js', icon: 'cib:js' },
-    { id: 4, skill: 'Tailwind', icon: 'file-icons:tailwind' },
-    { id: 5, skill: 'Bootstrap', icon: 'bi:bootstrap-fill' },
-    { id: 6, skill: 'Vue.js', icon: 'akar-icons:vue-fill' },
-])
-
-const Backend = ref([
-    { id: 1, skill: 'None.js', icon: 'akar-icons:node-fill' }
-])
-
-const Databases = ref([
-    { id: 1, skill: 'Supabase', icon: 'bxl:supabase' },
-    { id: 2, skill: 'Mysql', icon: 'cib:mysql' },
-])
 
 onMounted(() => {
     gsap.set(proj.value, {
@@ -312,12 +285,19 @@ onMounted(() => {
         </div>
     </section>
 
-    <section ref="parathir" class=" w-auto h-fit p-2">
-        <main class="mx-auto max-w-5xl py-3 2xl:px-3 px-3 pt-4 rounded-lg">
-            <div class="text-white/70 light:text-black flex items-center justify-between">
-                <h1 class="text-sm text-white/50 font-mono light:text-black/60">05 / SKILLS</h1>
-                <router-link to="/Skills"
-                    class="flex items-center justify-center gap-1 text-[12px] font-normal text-white/70 light:text-black/70">VIEW
+    <section ref="parathir" class="w-full px-3 py-8">
+        <main class="mx-auto max-w-5xl w-full">
+            <div class="mb-5 flex items-end justify-between gap-4 border-b border-white/10 pb-3 light:border-black/10">
+                <div>
+                    <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-300 light:text-lime-800">
+                        05 / Skills · Current toolkit
+                    </p>
+                    <h2 class="mt-1 font-Poppins text-2xl font-semibold text-white light:text-black">
+                        Skills &amp; tools
+                    </h2>
+                </div>
+                <router-link to="/skills"
+                    class="flex items-center justify-center gap-1 text-[12px] font-mono text-white/70 transition-colors hover:text-lime-300 light:text-black/70 light:hover:text-lime-800">VIEW
                     ALL
                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor"
                         class="bi bi-arrow-right text-white/70" viewBox="0 0 16 16">
@@ -325,56 +305,26 @@ onMounted(() => {
                             d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
                     </svg></router-link>
             </div>
-            <div class="mt-8">
-                <h1 class="font-Poppins text-sm light:text-black/50 text-white/70">Front End</h1>
-                <div class="grid 2xl:grid-cols-7 grid-cols-5 gap-2.5 w-fit text-gray-500 mt-2">
-                    <div v-for="front in frontend" :key="front.id">
-                        <div
-                            class="relative group flex items-center justify-center gap-3 rounded-2xl text-[13px] text-center text-gray-300 light:text-black">
-                            <Icon :icon="front.icon"
-                                class="2xl:h-10 h-8 2xl:w-10 w-8 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
-                                aria-hidden="true" />
-                            <div
-                                class="absolute p-2 -top-15 translate-y-2 group-hover:translate-y-0 opacity-0 light:bg-black bg-white group-hover:scale-120 group-hover:opacity-100 transition-all duration-100">
-                                <h1 class="light:text-white text-black/70">{{ front.skill }}</h1>
-                            </div>
-                        </div>
+            <div class="grid gap-4 md:grid-cols-2">
+                <article v-for="(group, index) in skillGroups" :key="group.id"
+                    class="border border-white/10 p-4 light:border-black/10">
+                    <div class="mb-4 flex items-center justify-between border-b border-white/10 pb-3 light:border-black/10">
+                        <h3 class="font-Poppins text-base font-medium text-white light:text-black">
+                            {{ group.title }}
+                        </h3>
+                        <span class="font-mono text-[10px] text-white/35 light:text-black/40">
+                            0{{ index + 1 }} / {{ String(group.skills.length).padStart(2, '0') }}
+                        </span>
                     </div>
-                </div>
-            </div>
-            <div class="mt-6">
-                <h1 class="font-Poppins text-sm light:text-black/50 text-white/70">Back End</h1>
-                <div class="grid 2xl:grid-cols-7 grid-cols-5 gap-2.5 w-fit text-gray-500 mt-2">
-                    <div v-for="Back in Backend" :key="Back.id">
-                        <div
-                            class="relative group flex items-center justify-center gap-3 rounded-2xl text-[13px] text-center text-gray-300 light:text-black">
-                            <Icon :icon="Back.icon"
-                                class="2xl:h-10 h-8 2xl:w-10 w-8 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
+                    <ul class="grid grid-cols-2 gap-2">
+                        <li v-for="skill in group.skills" :key="skill.name"
+                            class="flex min-h-12 items-center gap-2 border border-white/5 bg-black px-2.5 py-2 light:border-black/5 light:bg-white">
+                            <Icon :icon="skill.icon" class="h-5 w-5 shrink-0 text-lime-300 light:text-lime-800"
                                 aria-hidden="true" />
-                            <div
-                                class="absolute p-2 -top-15 translate-y-2 group-hover:translate-y-0 opacity-0 light:bg-black bg-white group-hover:scale-120 group-hover:opacity-100 transition-all duration-100">
-                                <h1 class="light:text-white/60 text-black/70">{{ Back.skill }}</h1>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="mt-6">
-                <h1 class="font-Poppins text-sm light:text-black/50 text-white/70">Database</h1>
-                <div class="grid 2xl:grid-cols-7 grid-cols-5 gap-2.5 w-fit text-gray-500 mt-2">
-                    <div v-for="data in Databases" :key="data.id">
-                        <div
-                            class="relative group flex items-center justify-center gap-3 rounded-2xl text-[13px] text-center text-gray-300 light:text-black">
-                            <Icon :icon="data.icon"
-                                class="2xl:h-10 h-8 2xl:w-10 w-8 shrink-0 light:text-black/50 text-white/50 hover:scale-120 transition"
-                                aria-hidden="true" />
-                            <div
-                                class="absolute p-2 -top-15 translate-y-2 group-hover:translate-y-0 opacity-0 light:bg-black bg-white group-hover:scale-120 group-hover:opacity-100 transition-all duration-100">
-                                <h1 class="light:text-white/60 text-black/70">{{ data.skill }}</h1>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                            <span class="text-xs text-white/70 light:text-black/70">{{ skill.name }}</span>
+                        </li>
+                    </ul>
+                </article>
             </div>
         </main>
     </section>

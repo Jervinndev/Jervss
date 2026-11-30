@@ -73,7 +73,12 @@ const router = createRouter({
     history: createWebHistory(import.meta.env.BASE_URL),
     routes,
     scrollBehavior(to, from, savedPosition) {
-        return { top: 0 }
+        if (savedPosition) {
+            return savedPosition
+        }
+        else {
+            return { top: 0, left: 0, behavior: 'smooth' }
+        }
     }
 });
 
