@@ -1,14 +1,24 @@
 <script setup>
-import { ref } from 'vue';
+import { nextTick, ref, watch } from 'vue';
+import { useRoute } from 'vue-router';
 import Sidebar from '../../components/Sidebar.vue';
 import Header from '../../components/header.vue';
 import Footer from '../../components/Footer.vue'
 
 const isSidebarOpen = ref(false)
+const pageScroller = ref(null)
+const route = useRoute()
 
 const toggleSidebar = () => {
     isSidebarOpen.value = !isSidebarOpen.value
 }
+
+watch(() => route.fullPath, async () => {
+    await nextTick()
+    if (pageScroller.value) {
+        pageScroller.value.scrollTop = 0
+    }
+})
 </script>
 
 <template>
@@ -17,7 +27,7 @@ const toggleSidebar = () => {
         <div class="2xl:pr-0 2xl:p-4 ">
             <Sidebar :isOpen="isSidebarOpen" @close="isSidebarOpen = false" />
         </div>
-        <div class="flex-1 h-full overflow-y-auto p-4">
+        <div ref="pageScroller" class="flex-1 h-full overflow-y-auto p-4">
             <router-view />
             <Footer class="font-mono" />
         </div>

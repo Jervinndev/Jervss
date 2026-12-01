@@ -1,7 +1,7 @@
 import islanderProject from '../assets/halaman1.png'
 import sarahKeykProject from '../assets/sarah1.png'
-import herbandangel from '../assets/herbandangel1.png'
-import botechkaProject from '../assets/botechka2.png'
+import herbandangel from '../assets/herbfinal.png'
+import botechkaProject from '../assets/botechkafinal.png'
 
 export const selectedProjects = [
     {
@@ -12,7 +12,7 @@ export const selectedProjects = [
         alt: 'Herb and Angel Motorshop web-based management system',
         purpose: 'A web-based management system for inventory, sales transactions, and customer credit records.',
         modalDescription: 'A web-based management system for Herb and Angel Motorshop that centralizes inventory, sales transactions, and customer credit records. It replaces handwritten processes with a faster and more accurate browser-based system for the cashier and owner.',
-        visitUrl: 'https://beginhub.vercel.app',
+        visitUrl: 'https://localhost:5173/',
         sourceUrl: 'https://github.com/Jervinndev/beginhub',
         techStack: ['HTML', 'CSS', 'JavaScript'],
         steps: [

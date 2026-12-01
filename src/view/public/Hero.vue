@@ -1,5 +1,5 @@
 <script setup>
-import { ref, onMounted, computed } from 'vue';
+import { ref, onMounted } from 'vue';
 import gsap from 'gsap';
 import { Globe, Gamepad2, Component, Code, ExternalLink, Handshake } from '@lucide/vue';
 import designerImg from '/src/assets/Markdesigner.png'
@@ -12,8 +12,7 @@ import { skillGroups } from '../../data/skills.js'
 
 const parasec = ref(null)
 const parathir = ref(null)
-const active = ref('Gamer')
-const currentImg = computed(() => tabs.find(t => t.label === active.value)?.img)
+const active = ref('Developer')
 const proj = ref([])
 
 const stats = [
@@ -34,6 +33,23 @@ const tabs = [
     { icon: Component, label: 'Designer', img: designerImg },
     { icon: Code, label: 'Developer', img: developerImg },
 ]
+
+const handleImageHover = (event) => {
+    const rect = event.currentTarget.getBoundingClientRect()
+    const position = (event.clientX - rect.left) / rect.width
+
+    if (position < 0.33) {
+        active.value = 'Gamer'
+    } else if (position < 0.66) {
+        active.value = 'Designer'
+    } else {
+        active.value = 'Developer'
+    }
+}
+
+const resetImage = () => {
+    active.value = 'Designer'
+}
 
 // const stats = [
 //     { value: "2+", label: "Years learning & building" },
@@ -111,15 +127,24 @@ onMounted(() => {
 
                 <div class="relative mx-auto w-full max-w-sm order-1">
                     <div class="absolute -inset-2 rounded-xl border border-gray-300/10 light:border-black/10"></div>
-                    <div
-                        class="relative overflow-hidden rounded-lg border border-gray-300/10 light:border-black/10 bg-[#0d0d0d] light:bg-white">
-                        <img :src="developerImg" alt="Mark Jervin Villones, front-end developer"
-                            class="aspect-[4/4.2] w-full object-cover grayscale hover:grayscale-0 transition duration-500" />
+                    <div class="relative overflow-hidden rounded-lg border border-gray-300/10 light:border-black/10 bg-[#0d0d0d] light:bg-white"
+                        @mousemove="handleImageHover" @mouseleave="resetImage">
+                        <div class="relative aspect-[4/4.2] w-full">
+                            <img v-for="tab in tabs" :key="tab.label" :src="tab.img"
+                                :alt="`Mark Jervin Villones - ${tab.label}`"
+                                class="absolute inset-0 h-full w-full object-cover grayscale transition-all duration-700"
+                                :class="active === tab.label
+                                    ? 'opacity-100 scale-100 grayscale-0'
+                                    : 'opacity-0 scale-105 grayscale'" />
+                        </div>
                         <div
                             class="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/90 to-transparent px-4 pb-4 pt-12">
                             <div>
                                 <p class="font-mono text-sm text-white">Mark Jervin Villones</p>
-                                <p class="mt-1 text-xs font-Poppins text-white/60">Front-end Developer</p>
+                                <p class="mt-1 text-xs font-Poppins text-white/60">
+                                    {{ active === 'Gamer' ? 'Gamer' : active === 'Designer' ? 'UI/UX Designer' :
+                                        'Front-end Developer' }}
+                                </p>
                             </div>
                             <span class="text-[11px] font-mono text-white/55 mt-6">RIZAL, PH</span>
                         </div>
