@@ -12,6 +12,19 @@ const workPrinciples = [
     { title: 'Responsive', description: 'The experience should feel comfortable on mobile and desktop.' },
     { title: 'Iteration', description: 'I test, learn, and refine the details as I go.' },
 ]
+
+const tesdaQualifications = [
+    {
+        code: '01',
+        title: 'Computer Systems Servicing',
+        level: 'NC II',
+    },
+    {
+        code: '02',
+        title: 'Cyber Threat Monitoring',
+        level: 'Level I',
+    },
+]
 </script>
 
 <template>
@@ -27,7 +40,7 @@ const workPrinciples = [
 
             <div class="grid md:grid-cols-[1.4fr_0.6fr] gap-8 md:gap-12 items-start py-8 md:py-10">
                 <div class="max-w-3xl">
-                    <p class="text-xs font-mono tracking-widest text-white/40 light:text-black/40">GET TO KNOW ME</p>
+                    <p class="text-xs font-mono tracking-widest text-lime-300 light:text-lime-800">GET TO KNOW ME</p>
                     <h1
                         class="mt-4 font-black font-space-mono text-3xl sm:text-4xl md:text-5xl leading-tight text-white light:text-black">
                         Building digital experiences with purpose.
@@ -76,7 +89,7 @@ const workPrinciples = [
             <section aria-labelledby="process-title" class="border-t border-gray-300/10 light:border-black/10 py-7">
                 <div class="mb-4 flex items-end justify-between gap-4">
                     <div>
-                        <p class="text-xs font-mono text-white/40 light:text-black/40">MY WORKFLOW</p>
+                        <p class="text-xs font-mono text-lime-300 light:text-lime-800">MY WORKFLOW</p>
                         <h2 id="process-title"
                             class="mt-1 font-Poppins text-lg font-medium text-white/80 light:text-black/80">
                             How I build a project
@@ -105,10 +118,44 @@ const workPrinciples = [
                 </div>
             </section>
 
+            <section aria-labelledby="tesda-title"
+                class="border-t border-gray-300/10 light:border-black/10 py-7">
+                <div class="mb-4 flex items-end justify-between gap-4">
+                    <div>
+                        <p class="text-xs font-mono text-lime-300 light:text-lime-800">TESDA</p>
+                        <h2 id="tesda-title"
+                            class="mt-1 font-Poppins text-lg font-medium text-white/80 light:text-black/80">
+                            Training &amp; qualifications
+                        </h2>
+                    </div>
+                    <span class="shrink-0 text-[11px] font-mono text-white/35 light:text-black/40">
+                        CERTIFICATION
+                    </span>
+                </div>
+                <div class="grid gap-3 md:grid-cols-2">
+                    <article v-for="qualification in tesdaQualifications" :key="qualification.code"
+                        class="rounded-lg border border-gray-300/10 light:border-black/10 bg-[#0d0d0d] light:bg-white p-4 md:p-5">
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <p class="font-Poppins text-sm font-medium text-white/85 light:text-black/80">
+                                    {{ qualification.title }}
+                                </p>
+                                <p class="mt-2 font-mono text-xs text-lime-300 light:text-lime-800">
+                                    {{ qualification.level }}
+                                </p>
+                            </div>
+                            <span class="font-mono text-sm text-white/35 light:text-black/35">
+                                {{ qualification.code }}
+                            </span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
             <section aria-labelledby="principles-title"
                 class="border-t border-gray-300/10 light:border-black/10 pt-6 mb-8">
                 <h2 id="principles-title"
-                    class="mb-4 text-xs font-mono tracking-widest text-white/40 light:text-black/40">
+                    class="mb-4 text-xs font-mono tracking-widest text-lime-300 light:text-lime-800">
                     WHAT MATTERS IN MY WORK
                 </h2>
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">

@@ -73,6 +73,7 @@ const overlay = ref(null);
                         <div class="flex flex-col items-center justify-center gap-4 w-full">
                             <ul
                                 class="flex flex-col 2xl:text-[16px] text-sm gap-2 font-normal font-space-mono 2xl:mt-8 mt-6 w-full text-white/60 light:text-black/60">
+                                <span class="font-mono text-xs text-lime-300 light:text-lime-800">OPERATION</span>
                                 <router-link to="/hero" @click="emit('close')"
                                     class="flex items-center gap-3 p-2 w-full hover:bg-white/10 light:hover:bg-gray-100 rounded-md hover:text-gray-300 hover:light:text-black"
                                     active-class="bg-white/10 light:bg-gray-100 light:text-black text-gray-300">
@@ -122,7 +123,7 @@ const overlay = ref(null);
                         </router-link>
                         <p
                             class="light:text-black/60 mb-1 text-white/60 font-light 2xl:text-[16px] text-sm font-space-mono">
-                            "Building practical, user-friendly applications made for real people and everyday use."
+                            "Building digital experiences with purpose."
                         </p>
                         <div class="relative flex items-center justify-start gap-2 mt-4">
                             <div

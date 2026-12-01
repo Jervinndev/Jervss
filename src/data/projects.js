@@ -1,24 +1,25 @@
-import islanderProject from '../assets/Frame 1.png'
-import sarahKeykProject from '../assets/Frame 96.png'
+import islanderProject from '../assets/halaman1.png'
+import sarahKeykProject from '../assets/sarah1.png'
 import herbandangel from '../assets/herbandangel1.png'
-import botechkaProject from '../assets/Frame 97.png'
+import botechkaProject from '../assets/botechka2.png'
 
 export const selectedProjects = [
     {
         id: 'Herb And Angel',
         title: 'Herb And Angel',
-        category: 'Learning platform',
+        category: 'Management system',
         image: herbandangel,
-        alt: 'BeginHub learning platform homepage',
-        purpose: 'An online certification platform for beginners to build knowledge and showcase their skills.',
+        alt: 'Herb and Angel Motorshop web-based management system',
+        purpose: 'A web-based management system for inventory, sales transactions, and customer credit records.',
+        modalDescription: 'A web-based management system for Herb and Angel Motorshop that centralizes inventory, sales transactions, and customer credit records. It replaces handwritten processes with a faster and more accurate browser-based system for the cashier and owner.',
         visitUrl: 'https://beginhub.vercel.app',
         sourceUrl: 'https://github.com/Jervinndev/beginhub',
         techStack: ['HTML', 'CSS', 'JavaScript'],
         steps: [
-            'Plan the certification flow and the information learners need to see.',
-            'Create an array of objects for the courses, lessons, and certification details.',
-            'Build the platform screens and connect each section to its content.',
-            'Check the layout on mobile and desktop, then publish the finished site.',
+            'Identify the manual sales, inventory, and customer credit processes used by the motorshop.',
+            'Design a centralized platform for sales transactions, stock records, and customer balances.',
+            'Develop browser-based modules for automated sales processing and inventory management.',
+            'Test cashier and owner workflows to provide accurate, real-time business information.',
         ],
     },
     {
@@ -61,18 +62,19 @@ export const otherProjects = [
     {
         id: 'botechka',
         title: 'BoteChka',
-        category: 'Product showcase',
+        category: 'Management system',
         image: botechkaProject,
         alt: 'BoteChka product showcase website',
-        purpose: 'A web project for presenting the BoteChka brand and its online experience.',
+        purpose: 'A medicine management system with inventory analytics for Botika ng Bayan.',
+        modalDescription: 'BoteChka is a centralized medicine management system for the Botika ng Bayan in Barangay Calumpang, Binangonan, Rizal. It manages medicine records, requests, stock movements, beneficiaries, and dispensing transactions while providing inventory analytics for expiration tracking, restocking, and dispensing trends.',
         visitUrl: 'https://botechka.vercel.app',
         sourceUrl: 'https://github.com/Jervinndev/botechka',
         techStack: ['HTML', 'CSS', 'JavaScript'],
         steps: [
-            'Define the project content and the key experience for visitors.',
-            'Create reusable objects for the content that appears across the page.',
-            'Build and style the page to present the brand clearly.',
-            'Test the final layout on different screen sizes and deploy it.',
+            'Identify the facility’s manual inventory, medicine request, and dispensing processes.',
+            'Centralize medicine, beneficiary, stock movement, and dispensing records.',
+            'Develop inventory analytics for stock status, expiration dates, and dispensing trends.',
+            'Test the system to improve accuracy, restocking decisions, and medicine availability.',
         ],
     },
 ]

@@ -86,7 +86,7 @@ onMounted(() => {
 
             <div class="grid md:grid-cols-[1.2fr_0.8fr] gap-8 md:gap-10 items-center py-4 md:py-10">
                 <div class="2xl:order-1 order-2">
-                    <p class="text-xs font-mono tracking-widest text-white/40 light:text-black/40">GET TO KNOW ME</p>
+                    <p class="text-xs font-mono tracking-widest text-lime-300 light:text-lime-800">GET TO KNOW ME</p>
                     <h1
                         class="mt-4 font-black font-space-mono text-3xl sm:text-4xl md:text-5xl leading-tight text-white light:text-black">
                         Building digital experiences with purpose.
@@ -130,7 +130,7 @@ onMounted(() => {
             <section aria-labelledby="approach-title" class="border-t border-gray-300/10 light:border-black/10 py-7">
                 <div class="mb-4 flex items-end justify-between gap-4">
                     <div>
-                        <p class="text-xs font-mono text-white/40 light:text-black/40">WHAT I BRING</p>
+                        <p class="text-xs font-mono text-lime-300 light:text-lime-800">WHAT I BRING</p>
                         <h2 id="approach-title"
                             class="mt-1 font-Poppins text-lg font-medium text-white/80 light:text-black/80">
                             My approach
@@ -162,7 +162,7 @@ onMounted(() => {
                     :class="index < stats.length - 1 ? 'md:border-r' : ''">
                     <p class="font-mono text-xl font-bold text-white/80 light:text-black/80">{{ stat.value }}</p>
                     <p class="mt-1 font-Poppins text-[11px] leading-5 text-white/40 light:text-black/50">{{ stat.label
-                        }}</p>
+                    }}</p>
                 </div>
             </section>
         </main>
@@ -225,7 +225,7 @@ onMounted(() => {
     <section class="flex items-center justify-center w-full transition-colors duration-500 px-3 md:px-6">
         <div class="w-full flex items-center justify-center flex-col mt-4">
             <div
-                class="mx-auto max-w-5xl w-full mb-5 py-3 2xl:px-3 flex items-center justify-between border-b border-white/10 light:border-black/10 transition-colors duration-500">
+                class="mx-auto max-w-5xl w-full mb-5 py-3 2xl:px-0 flex items-center justify-between border-b border-white/10 light:border-black/10 transition-colors duration-500">
                 <div>
                     <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-300 light:text-lime-800">
                         Curated work
@@ -286,13 +286,13 @@ onMounted(() => {
     </section>
 
     <section ref="parathir" class="w-full px-3 py-8">
-        <main class="mx-auto max-w-5xl w-full">
+        <main class="mx-auto max-w-5xl w-full mt-2">
             <div class="mb-5 flex items-end justify-between gap-4 border-b border-white/10 pb-3 light:border-black/10">
                 <div>
                     <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-300 light:text-lime-800">
                         05 / Skills · Current toolkit
                     </p>
-                    <h2 class="mt-1 font-Poppins text-2xl font-semibold text-white light:text-black">
+                    <h2 class="mt-1 font-Poppins text-lg font-medium text-white light:text-black">
                         Skills &amp; tools
                     </h2>
                 </div>
@@ -308,7 +308,8 @@ onMounted(() => {
             <div class="grid gap-4 md:grid-cols-2">
                 <article v-for="(group, index) in skillGroups" :key="group.id"
                     class="border border-white/10 p-4 light:border-black/10">
-                    <div class="mb-4 flex items-center justify-between border-b border-white/10 pb-3 light:border-black/10">
+                    <div
+                        class="mb-4 flex items-center justify-between border-b border-white/10 pb-3 light:border-black/10">
                         <h3 class="font-Poppins text-base font-medium text-white light:text-black">
                             {{ group.title }}
                         </h3>
