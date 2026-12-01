@@ -101,7 +101,7 @@ const tesdaQualifications = [
                 </div>
                 <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
                     <article v-for="step in processSteps" :key="step.number"
-                        class="rounded-lg border border-gray-300/10 light:border-black/10 bg-[#0d0d0d] light:bg-white p-4 md:p-5">
+                        class="rounded-lg border border-gray-300/10 light:border-black/10 bg-black light:bg-white p-4 md:p-5">
                         <div class="flex items-center justify-between">
                             <span class="font-mono text-xs tracking-widest text-white/40 light:text-black/45">
                                 {{ step.phase }}
@@ -134,7 +134,7 @@ const tesdaQualifications = [
                 </div>
                 <div class="grid gap-3 md:grid-cols-2">
                     <article v-for="qualification in tesdaQualifications" :key="qualification.code"
-                        class="rounded-lg border border-gray-300/10 light:border-black/10 bg-[#0d0d0d] light:bg-white p-4 md:p-5">
+                        class="rounded-lg border border-gray-300/10 light:border-black/10 bg-black light:bg-white p-4 md:p-5">
                         <div class="flex items-start justify-between gap-4">
                             <div>
                                 <p class="font-Poppins text-sm font-medium text-white/85 light:text-black/80">
@@ -160,7 +160,7 @@ const tesdaQualifications = [
                 </h2>
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
                     <article v-for="principle in workPrinciples" :key="principle.title"
-                        class="rounded-lg border border-gray-300/10 light:border-black/10 bg-[#0d0d0d] light:bg-white p-4">
+                        class="rounded-lg border border-gray-300/10 light:border-black/10 bg-black light:bg-white p-4">
                         <h3 class="font-Poppins text-sm font-medium text-white/80 light:text-black/80">
                             {{ principle.title }}
                         </h3>

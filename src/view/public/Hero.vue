@@ -98,6 +98,11 @@ onMounted(() => {
         <main class="mx-auto max-w-5xl w-full pt-2">
             <div class="flex items-center justify-between">
                 <span class="text-[12px] font-mono text-white/40 light:text-black/40">01 / HOME</span>
+                <a href="/MarkJervinVillonesResume.pdf" download="MarkJervinVillonesResume.pdf"
+                    target="_blank" rel="noopener"
+                    class="rounded-full border border-gray-300/10 light:border-black/10 px-3 py-1.5 text-xs font-mono text-white/55 light:text-black/55">
+                    Resume
+                </a>
             </div>
 
             <div class="grid md:grid-cols-[1.2fr_0.8fr] gap-8 md:gap-10 items-center py-4 md:py-10">
@@ -109,13 +114,13 @@ onMounted(() => {
                     </h1>
                     <p
                         class="mt-5 max-w-2xl font-Poppins text-sm md:text-base leading-7 text-white/55 light:text-black/60">
-                        I’m Mark Jervin Villones, a front-end developer passionate about turning ideas into clear,
-                        responsive, and engaging digital experiences.
+                        Hi! I’m Mark Jervin Villones, a front-end developer who enjoys turning ideas into clean,
+                        responsive, and easy-to-use digital experiences.
                     </p>
                     <p
                         class="mt-3 max-w-2xl font-Poppins text-sm md:text-base leading-7 text-white/55 light:text-black/60">
-                        My work combines thoughtful UI/UX, modern front-end tools, and close attention to detail.
-                        I’m always learning and building better ways to make every interface feel simple and purposeful.
+                        I’m always learning by building different projects from web management systems to creative
+                        interfaces while improving my UI/UX skills and attention to detail.
                     </p>
                     <div class="mt-6 flex flex-wrap gap-2">
                         <span v-for="skill in ['Front-end development', 'UI/UX', 'Visual design']" :key="skill"

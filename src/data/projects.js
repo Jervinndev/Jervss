@@ -5,8 +5,8 @@ import botechkaProject from '../assets/botechkafinal.png'
 
 export const selectedProjects = [
     {
-        id: 'Herb And Angel',
-        title: 'Herb And Angel',
+        id: 'Herb And Angel MotorShop',
+        title: 'Herb And Angel MotorShop',
         category: 'Management system',
         image: herbandangel,
         alt: 'Herb and Angel Motorshop web-based management system',
@@ -14,7 +14,7 @@ export const selectedProjects = [
         modalDescription: 'A web-based management system for Herb and Angel Motorshop that centralizes inventory, sales transactions, and customer credit records. It replaces handwritten processes with a faster and more accurate browser-based system for the cashier and owner.',
         visitUrl: 'https://localhost:5173/',
         sourceUrl: 'https://github.com/Jervinndev/beginhub',
-        techStack: ['HTML', 'CSS', 'JavaScript'],
+        techStack: ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL', 'Xampp'],
         steps: [
             'Identify the manual sales, inventory, and customer credit processes used by the motorshop.',
             'Design a centralized platform for sales transactions, stock records, and customer balances.',
@@ -29,6 +29,7 @@ export const selectedProjects = [
         image: sarahKeykProject,
         alt: 'Sarah Keyk digital marketing website',
         purpose: 'A digital marketing showcase designed to improve brand visibility and engagement.',
+        modalDescription: 'My first static e-commerce project, to sir Daluyon. It is a digital marketing showcase for Sarah Keyk, a brand that sells handmade accessories. In this website highlights the brand’s products and story while providing an engaging online experience for visitors.',
         visitUrl: 'https://frabjous-bubblegum-845540.netlify.app/',
         sourceUrl: 'https://github.com/Jervinndev/SarahKeyk',
         techStack: ['HTML', 'CSS', 'JavaScript'],
@@ -69,7 +70,7 @@ export const otherProjects = [
         modalDescription: 'BoteChka is a centralized medicine management system for the Botika ng Bayan in Barangay Calumpang, Binangonan, Rizal. It manages medicine records, requests, stock movements, beneficiaries, and dispensing transactions while providing inventory analytics for expiration tracking, restocking, and dispensing trends.',
         visitUrl: 'https://botechka.vercel.app',
         sourceUrl: 'https://github.com/Jervinndev/botechka',
-        techStack: ['HTML', 'CSS', 'JavaScript'],
+        techStack: ['Vue.js', 'Vite', 'JavaScript', 'Tailwind CSS', 'Supabase'],
         steps: [
             'Identify the facility’s manual inventory, medicine request, and dispensing processes.',
             'Centralize medicine, beneficiary, stock movement, and dispensing records.',
