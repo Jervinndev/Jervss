@@ -30,7 +30,7 @@ export const selectedProjects = [
         alt: 'Sarah Keyk digital marketing website',
         purpose: 'A digital marketing showcase designed to improve brand visibility and engagement.',
         modalDescription: 'My first static e-commerce project, to sir Daluyon. It is a digital marketing showcase for Sarah Keyk, a brand that sells handmade accessories. In this website highlights the brand’s products and story while providing an engaging online experience for visitors.',
-        visitUrl: 'https://frabjous-bubblegum-845540.netlify.app/',
+        visitUrl: 'https://sarahkeyks.netlify.app/',
         sourceUrl: 'https://github.com/Jervinndev/SarahKeyk',
         techStack: ['HTML', 'CSS', 'JavaScript'],
         steps: [
