@@ -42,25 +42,25 @@ const overlay = ref(null);
                                 <button type="button" @click.stop="setDark" :aria-pressed="themeMode === 'dark'"
                                     aria-label="Dark theme"
                                     :class="themeMode === 'dark'
-                                        ? (isLight ? 'bg-black text-white border-black/10' : 'bg-white/10 text-white border-white/10')
+                                        ? (isLight ? 'bg-white text-black' : 'bg-white/10 text-white border-white/10')
                                         : (isLight ? 'bg-transparent text-black/50 border-transparent' : 'bg-transparent text-white/60 border-transparent')"
-                                    class="border p-1.5 rounded-4xl transition-colors">
+                                    class="p-1.5 rounded-4xl transition-colors">
                                     <Moon size="16" />
                                 </button>
                                 <button type="button" @click.stop="setLight" :aria-pressed="themeMode === 'light'"
                                     aria-label="Light theme"
                                     :class="themeMode === 'light'
-                                        ? (isLight ? 'bg-black text-white border-black' : 'bg-white text-black border-white')
+                                        ? (isLight ? 'bg-white text-black' : 'bg-white text-black border-white')
                                         : (isLight ? 'bg-transparent text-black/50 border-transparent' : 'bg-transparent text-white/60 border-transparent')"
-                                    class="border p-1.5 rounded-4xl transition-colors">
+                                    class="p-1.5 rounded-4xl transition-colors">
                                     <Sun size="16" />
                                 </button>
                                 <button type="button" @click.stop="setSystem" :aria-pressed="themeMode === 'system'"
                                     aria-label="System theme"
                                     :class="themeMode === 'system'
-                                        ? (isLight ? 'bg-black text-white border-black/10' : 'bg-white/10 text-white border-white/10')
+                                        ? (isLight ? 'bg-white text-black' : 'bg-white/10 text-white border-white/10')
                                         : (isLight ? 'bg-transparent text-black/50 border-transparent' : 'bg-transparent text-white/60 border-transparent')"
-                                    class="border p-1.5 rounded-4xl transition-colors">
+                                    class="p-1.5 rounded-4xl transition-colors">
                                     <Laptop2 size="16" />
                                 </button>
                             </div>
