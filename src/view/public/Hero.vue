@@ -5,10 +5,13 @@ import { Globe, Gamepad2, Component, Code, ExternalLink, Handshake } from '@luci
 import designerImg from '/src/assets/Markdesigner.png'
 import gamerImg from '/src/assets/Markgamerss.png'
 import developerImg from '/src/assets/Marksss.png'
+import educationCollegeImg from '/src/assets/307123781_466656242172756_4601884538598477164_n.jpg'
+import educationHighSchoolImg from '/src/assets/438305239_920154059908628_3853073436611594463_n.jpg'
+import educationElementaryImg from '/src/assets/515436782_1146882127460603_1661407609528652170_n.jpg'
 import { Icon } from '@iconify/vue';
 import Footer from '../../components/Footer.vue'
 import { selectedProjects } from '../../data/projects.js'
-import { skillGroups } from '../../data/skills.js'
+import { forhero } from '../../data/skills.js'
 
 const parasec = ref(null)
 const parathir = ref(null)
@@ -20,6 +23,12 @@ const stats = [
     { value: '10+', label: 'Projects completed' },
     { value: '10', label: 'Tools & technologies' },
     { value: '100%', label: 'Attention to detail' },
+]
+
+const education = [
+    { id: 1, img: educationCollegeImg, school: 'University of Rizal System', loc: 'Calumpang, Binangonan, Rizal', year: '2024-2026' },
+    { id: 2, img: educationHighSchoolImg, school: 'Binangonan Catholic College', loc: 'Janosa, Binangonan, Rizal', year: '2024-2026' },
+    { id: 3, img: educationElementaryImg, school: 'Kaytome Gulod Elementary School', loc: 'Kaytome, Binangonan, Rizal', year: '2024-2026' }
 ]
 
 const highlights = [
@@ -98,8 +107,8 @@ onMounted(() => {
         <main class="mx-auto max-w-5xl w-full pt-2">
             <div class="flex items-center justify-between">
                 <span class="text-[12px] font-mono text-white/40 light:text-black/40">01 / HOME</span>
-                <a href="/MarkJervinVillonesResume.pdf" download="MarkJervinVillonesResume.pdf"
-                    target="_blank" rel="noopener"
+                <a href="/MarkJervinVillonesResume.pdf" download="MarkJervinVillonesResume.pdf" target="_blank"
+                    rel="noopener"
                     class="rounded-full border border-gray-300/10 light:border-black/10 px-3 py-1.5 text-xs font-mono text-white/55 light:text-black/55">
                     Resume
                 </a>
@@ -336,7 +345,7 @@ onMounted(() => {
                     </svg></router-link>
             </div>
             <div class="grid gap-4 md:grid-cols-2">
-                <article v-for="(group, index) in skillGroups" :key="group.id"
+                <article v-for="(group, index) in forhero" :key="group.id"
                     class="border border-white/10 p-4 light:border-black/10">
                     <div
                         class="mb-4 flex items-center justify-between border-b border-white/10 pb-3 light:border-black/10">
@@ -355,6 +364,44 @@ onMounted(() => {
                             <span class="text-xs text-white/70 light:text-black/70">{{ skill.name }}</span>
                         </li>
                     </ul>
+                </article>
+            </div>
+        </main>
+    </section>
+
+    <section class="w-full px-3 py-8" aria-labelledby="education-title">
+        <main class="mx-auto max-w-5xl w-full">
+            <div class="mb-5 flex items-end justify-between gap-4 border-b border-white/10 pb-3 light:border-black/10">
+                <div>
+                    <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-300 light:text-lime-800">
+                        04 / Academic background
+                    </p>
+                    <h2 id="education-title" class="mt-1 font-Poppins text-lg font-medium text-white light:text-black">
+                        Education
+                    </h2>
+                </div>
+                <router-link to="/education"
+                    class="flex items-center justify-center gap-1 text-[12px] font-mono text-white/70 transition-colors hover:text-lime-300 light:text-black/70 light:hover:text-lime-800">
+                    VIEW ALL
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor"
+                        class="bi bi-arrow-right" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                            d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
+                    </svg>
+                </router-link>
+            </div>
+            <div class="grid gap-3 md:grid-cols-3">
+                <article v-for="item in education" :key="item.id"
+                    class="flex items-center gap-4 rounded-lg border border-white/10 bg-[#0d0d0d] p-3 light:border-black/10 light:bg-white">
+                    <img :src="item.img" :alt="item.school"
+                        class="h-12 w-12 shrink-0 rounded-full object-cover grayscale transition duration-300 hover:grayscale-0">
+                    <div class="min-w-0">
+                        <h3 class="font-Poppins text-sm font-medium text-white/80 light:text-black/80">
+                            {{ item.school }}
+                        </h3>
+                        <p class="mt-1 text-xs text-white/40 light:text-black/50">{{ item.loc }}</p>
+                        <p class="mt-1 font-mono text-[10px] text-lime-300 light:text-lime-800">{{ item.year }}</p>
+                    </div>
                 </article>
             </div>
         </main>

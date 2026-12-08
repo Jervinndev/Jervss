@@ -7,7 +7,6 @@ import About from '../view/public/about.vue';
 import Collaboration from '../view/public/Collaboration.vue';
 import Projects from '../view/public/Project.vue';
 import Hero from '../view/public/Hero.vue';
-import Education from '../view/public/Education.vue';
 import Skills from '../view/public/techskills.vue';
 import What from '../view/public/whatido.vue';
 import Community from '../view/public/Community.vue'
@@ -39,11 +38,6 @@ const routes = [
                 path: "/skills",
                 name: "skills",
                 component: Skills,
-            },
-            {
-                path: "/education",
-                name: "education",
-                component: Education,
             },
             {
                 path: "/projects",
