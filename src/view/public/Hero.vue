@@ -380,19 +380,11 @@ onMounted(() => {
                         Education
                     </h2>
                 </div>
-                <router-link to="/education"
-                    class="flex items-center justify-center gap-1 text-[12px] font-mono text-white/70 transition-colors hover:text-lime-300 light:text-black/70 light:hover:text-lime-800">
-                    VIEW ALL
-                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor"
-                        class="bi bi-arrow-right" viewBox="0 0 16 16">
-                        <path fill-rule="evenodd"
-                            d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
-                    </svg>
-                </router-link>
+
             </div>
             <div class="grid gap-3 md:grid-cols-3">
                 <article v-for="item in education" :key="item.id"
-                    class="flex items-center gap-4 rounded-lg border border-white/10 bg-[#0d0d0d] p-3 light:border-black/10 light:bg-white">
+                    class="flex items-center gap-4 rounded-lg border border-white/10 bg-black p-3 light:border-black/10 light:bg-white">
                     <img :src="item.img" :alt="item.school"
                         class="h-12 w-12 shrink-0 rounded-full object-cover grayscale transition duration-300 hover:grayscale-0">
                     <div class="min-w-0">

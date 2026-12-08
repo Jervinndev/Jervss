@@ -16,7 +16,7 @@ const toggleSidebar = () => {
 watch(() => route.fullPath, async () => {
     await nextTick()
     if (pageScroller.value) {
-        pageScroller.value.scrollTop = 0
+        pageScroller.value.scrollTo({ top: 0, left: 0, behavior: 'instant' })
     }
 })
 </script>
