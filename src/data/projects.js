@@ -2,6 +2,7 @@ import islanderProject from '../assets/halaman1.png'
 import sarahKeykProject from '../assets/sarah1.png'
 import herbandangel from '../assets/herbfinal.png'
 import botechkaProject from '../assets/botechkafinal.png'
+import OinkTrack from '../assets/OinkTrack1.png'
 
 export const selectedProjects = [
     {
@@ -76,6 +77,24 @@ export const otherProjects = [
             'Centralize medicine, beneficiary, stock movement, and dispensing records.',
             'Develop inventory analytics for stock status, expiration dates, and dispensing trends.',
             'Test the system to improve accuracy, restocking decisions, and medicine availability.',
+        ],
+    },
+    {
+        id: 'OinkTrack',
+        title: 'OinkTrack',
+        category: 'Mobile system',
+        image: OinkTrack,
+        alt: 'OinkTrack product showcase website',
+        purpose: 'A mobile application for tracking your personal expenses and checking your spending habits over time.',
+        modalDescription: 'OinkTrack is a mobile application designed for tracking personal expenses. It allows users to log their daily expenditures, categorize them, and visualize spending patterns over time. The app aims to help users manage their finances more effectively by providing insights into their spending habits.',
+        visitUrl: 'https://oink-track.vercel.app/',
+        sourceUrl: 'https://github.com/Jervinndev/oinktrack',
+        techStack: ['React native', 'TypeScript', 'Expo Go', 'Tailwind CSS', 'Sqlite'],
+        steps: [
+            'Identify the manual expense tracking methods used by individuals.',
+            'Centralize expense records and categorize them.',
+            'Develop analytics for visualizing spending patterns and identifying trends.',
+            'Test the system to improve accuracy and user experience.',
         ],
     },
 ]

@@ -201,7 +201,7 @@ onMounted(() => {
                     :class="index < stats.length - 1 ? 'md:border-r' : ''">
                     <p class="font-mono text-xl font-bold text-white/80 light:text-black/80">{{ stat.value }}</p>
                     <p class="mt-1 font-Poppins text-[11px] leading-5 text-white/40 light:text-black/50">{{ stat.label
-                        }}</p>
+                    }}</p>
                 </div>
             </section>
         </main>

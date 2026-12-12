@@ -45,6 +45,12 @@ html:not(light) ::selection {
   scroll-behavior: smooth;
 }
 
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
 html {
   /* Default: Dark Mode Setup */
   background-color: #000;
