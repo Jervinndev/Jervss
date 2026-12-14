@@ -27,7 +27,7 @@ watch(() => route.fullPath, async () => {
         <div class="2xl:pr-0 2xl:p-4 ">
             <Sidebar :isOpen="isSidebarOpen" @close="isSidebarOpen = false" />
         </div>
-        <div ref="pageScroller" class="flex-1 h-full overflow-y-auto p-4">
+        <div ref="pageScroller" class="flex-1 h-full overflow-y-auto p-4 pt-20 lg:pt-4">
             <router-view />
             <Footer class="font-mono" />
         </div>

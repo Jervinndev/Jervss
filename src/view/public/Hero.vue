@@ -103,7 +103,7 @@ onMounted(() => {
 
 <template>
     <!-- Hero -->
-    <section class="w-full px-3 mt-10 transition-colors duration-500">
+    <section class="w-full 2xl:px-3 px-3 md:px-10 mt-4 transition-colors duration-500">
         <main class="mx-auto max-w-5xl w-full pt-2">
             <div class="flex items-center justify-between">
                 <span class="text-[12px] font-mono text-white/40 light:text-black/40">01 / HOME</span>
@@ -114,11 +114,11 @@ onMounted(() => {
                 </a>
             </div>
 
-            <div class="grid md:grid-cols-[1.2fr_0.8fr] gap-8 md:gap-10 items-center py-4 md:py-10">
-                <div class="2xl:order-1 order-2">
+            <div class="grid md:grid-cols-[1.2fr_0.8fr] gap-8 md:gap-10 items-center py-4 2xl:py-10">
+                <div class="2xl:order-1 md:order-2 order-2">
                     <p class="text-xs font-mono tracking-widest text-lime-300 light:text-lime-800">GET TO KNOW ME</p>
                     <h1
-                        class="mt-4 font-black font-space-mono text-3xl sm:text-4xl md:text-5xl leading-tight text-white light:text-black">
+                        class="mt-4 font-black font-space-mono text-3xl sm:text-4xl 2xl:text-5xl md:text-3xl leading-tight text-white light:text-black">
                         Building digital experiences with purpose.
                     </h1>
                     <p
@@ -139,7 +139,7 @@ onMounted(() => {
                     </div>
                 </div>
 
-                <div class="relative mx-auto w-full max-w-sm order-1">
+                <div class="relative mx-auto w-full max-w-sm 2xl:order-1 md:order-2">
                     <div class="absolute -inset-2 rounded-xl border border-gray-300/10 light:border-black/10"></div>
                     <div class="relative overflow-hidden rounded-lg border border-gray-300/10 light:border-black/10 bg-[#0d0d0d] light:bg-white"
                         @mousemove="handleImageHover" @mouseleave="resetImage">
@@ -201,7 +201,7 @@ onMounted(() => {
                     :class="index < stats.length - 1 ? 'md:border-r' : ''">
                     <p class="font-mono text-xl font-bold text-white/80 light:text-black/80">{{ stat.value }}</p>
                     <p class="mt-1 font-Poppins text-[11px] leading-5 text-white/40 light:text-black/50">{{ stat.label
-                    }}</p>
+                        }}</p>
                 </div>
             </section>
         </main>
@@ -261,7 +261,7 @@ onMounted(() => {
     </section> -->
 
     <!-- Project -->
-    <section class="flex items-center justify-center w-full transition-colors duration-500 px-3 md:px-6">
+    <section class="flex items-center justify-center w-full transition-colors duration-500 2xl:px-3 px-3 md:px-10">
         <div class="w-full flex items-center justify-center flex-col mt-4">
             <div
                 class="mx-auto max-w-5xl w-full mb-5 py-3 2xl:px-0 flex items-center justify-between border-b border-white/10 light:border-black/10 transition-colors duration-500">
@@ -324,7 +324,7 @@ onMounted(() => {
         </div>
     </section>
 
-    <section ref="parathir" class="w-full px-3 py-8">
+    <section ref="parathir" class="w-full 2xl:px-3 px-3 md:px-10 py-8">
         <main class="mx-auto max-w-5xl w-full mt-2">
             <div class="mb-5 flex items-end justify-between gap-4 border-b border-white/10 pb-3 light:border-black/10">
                 <div>
@@ -369,7 +369,7 @@ onMounted(() => {
         </main>
     </section>
 
-    <section class="w-full px-3 py-8" aria-labelledby="education-title">
+    <section class="w-full 2xl:px-3 px-3 md:px-10 py-8" aria-labelledby="education-title">
         <main class="mx-auto max-w-5xl w-full">
             <div class="mb-5 flex items-end justify-between gap-4 border-b border-white/10 pb-3 light:border-black/10">
                 <div>

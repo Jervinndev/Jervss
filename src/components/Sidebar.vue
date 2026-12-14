@@ -17,7 +17,7 @@ const emit = defineEmits(['close'])
 
 const { themeMode, isLight, setDark, setLight, setSystem } = useTheme()
 const { isMuted, toggleMute } = useSound()
-const isDesktop = useMediaQuery('(min-width: 640px)')
+const isDesktop = useMediaQuery('(min-width: 1026px)')
 
 const overlay = ref(null);
 </script>
@@ -26,8 +26,8 @@ const overlay = ref(null);
     <Transition enter-active-class="transition-transform duration-300 ease-out"
         leave-active-class="transition-transform duration-300 ease-in" enter-from-class="-translate-x-full"
         enter-to-class="translate-x-0" leave-from-class="translate-x-0" leave-to-class="-translate-x-full">
-        <section v-if="isOpen || isDesktop" class="h-full "
-            :class="isOpen ? 'fixed inset-0 z-150 flex bg-black/50 sm:static sm:bg-transparent w-70' : 'hidden sm:block'"
+        <section v-if="isOpen || isDesktop" class="h-full"
+            :class="isOpen && !isDesktop ? 'fixed inset-0 z-150 flex w-full bg-black/50' : isDesktop ? 'block w-70' : 'hidden'"
             @click="emit('close')">
             <aside
                 class="flex items-start justify-start h-full w-70 2xl:rounded-2xl rounded-none light:text-gray-900 light:bg-white bg-black z-50 2xl:border border-r light:border-black/10 border-gray-300/10">
