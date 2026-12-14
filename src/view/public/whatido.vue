@@ -58,7 +58,7 @@ onMounted(() => {
 </script>
 
 <template>
-    <section class="w-full px-3 mt-10 pb-12 transition-colors duration-500">
+    <section class="w-full 2xl:px-3 px-3 md:px-10 mt-10 pb-12 transition-colors duration-500">
         <div class="mx-auto max-w-5xl w-full">
             <div class="flex items-center justify-between py-3">
                 <router-link to="/hero"
@@ -78,7 +78,8 @@ onMounted(() => {
                         Services<span class="text-lime-300 light:text-lime-800">.</span>
                     </h1>
                     <p class="mt-4 max-w-xl text-sm leading-7 text-white/50 light:text-black/60">
-                        From the first sketch to the finished experience, I help turn ideas into useful digital products.
+                        From the first sketch to the finished experience, I help turn ideas into useful digital
+                        products.
                     </p>
                 </div>
                 <p class="font-mono text-[11px] leading-6 text-white/35 light:text-black/40 md:text-right">
@@ -114,7 +115,8 @@ onMounted(() => {
                                 class="h-5 w-5 text-lime-300 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 light:text-lime-800"
                                 aria-hidden="true" />
                         </div>
-                        <p class="mt-5 font-mono text-[10px] uppercase tracking-[0.15em] text-lime-300 light:text-lime-800">
+                        <p
+                            class="mt-5 font-mono text-[10px] uppercase tracking-[0.15em] text-lime-300 light:text-lime-800">
                             {{ service.category }}
                         </p>
                         <h3 class="mt-2 font-Poppins text-xl font-medium text-white light:text-black">

@@ -23,14 +23,22 @@ const overlay = ref(null);
 </script>
 
 <template>
-    <Transition enter-active-class="transition-transform duration-300 ease-out"
-        leave-active-class="transition-transform duration-300 ease-in" enter-from-class="-translate-x-full"
-        enter-to-class="translate-x-0" leave-from-class="translate-x-0" leave-to-class="-translate-x-full">
-        <section v-if="isOpen || isDesktop" class="h-full"
-            :class="isOpen && !isDesktop ? 'fixed inset-0 z-150 flex w-full bg-black/50' : isDesktop ? 'block w-70' : 'hidden'"
-            @click="emit('close')">
-            <aside
-                class="flex items-start justify-start h-full w-70 2xl:rounded-2xl rounded-none light:text-gray-900 light:bg-white bg-black z-50 2xl:border border-r light:border-black/10 border-gray-300/10">
+    <section class="h-full" :class="isDesktop ? 'block w-70' : ''">
+        <Transition enter-active-class="transition-[opacity,transform] duration-200 ease-out"
+            leave-active-class="transition-[opacity,transform] duration-200 ease-in"
+            enter-from-class="opacity-0 scale-95" enter-to-class="opacity-100 scale-100"
+            leave-from-class="opacity-100 scale-100" leave-to-class="opacity-0 scale-95">
+            <div v-if="isOpen && !isDesktop" class="fixed inset-0 z-150 bg-black/50"
+                @click="emit('close')" />
+        </Transition>
+        <Transition enter-active-class="transition-transform duration-300 ease-out"
+            leave-active-class="transition-transform duration-300 ease-in" enter-from-class="-translate-x-full"
+            enter-to-class="translate-x-0" leave-from-class="translate-x-0" leave-to-class="-translate-x-full">
+            <div v-if="isOpen || isDesktop"
+                :class="isDesktop ? 'relative h-full w-70' : 'fixed inset-y-0 left-0 z-160 w-70'"
+                @click.stop>
+                <aside
+                    class="flex items-start justify-start h-full w-full 2xl:rounded-2xl rounded-none light:text-gray-900 light:bg-white bg-black 2xl:border border-r light:border-black/10 border-gray-300/10">
                 <nav
                     class="mx-auto max-w-7xl w-full h-full light:text-black/60 light:bg-transparent text-white/80 flex flex-col items-start justify-between sm:p-3 md:p-6 p-4">
                     <div class="flex flex-col items-start justify-start w-full">
@@ -157,7 +165,8 @@ const overlay = ref(null);
                         </div>
                     </div>
                 </nav>
-            </aside>
-        </section>
-    </Transition>
+                </aside>
+            </div>
+        </Transition>
+    </section>
 </template>

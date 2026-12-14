@@ -12,6 +12,7 @@ import { Icon } from '@iconify/vue';
 import Footer from '../../components/Footer.vue'
 import { selectedProjects } from '../../data/projects.js'
 import { forhero } from '../../data/skills.js'
+import GithubContributions from '../../components/modals/GithubContributions.vue'
 
 const parasec = ref(null)
 const parathir = ref(null)
@@ -103,7 +104,7 @@ onMounted(() => {
 
 <template>
     <!-- Hero -->
-    <section class="w-full 2xl:px-3 px-3 md:px-10 mt-4 transition-colors duration-500">
+    <section class="w-full 2xl:px-3 px-3 md:px-10 mt-10 transition-colors duration-500">
         <main class="mx-auto max-w-5xl w-full pt-2">
             <div class="flex items-center justify-between">
                 <span class="text-[12px] font-mono text-white/40 light:text-black/40">01 / HOME</span>
@@ -201,7 +202,7 @@ onMounted(() => {
                     :class="index < stats.length - 1 ? 'md:border-r' : ''">
                     <p class="font-mono text-xl font-bold text-white/80 light:text-black/80">{{ stat.value }}</p>
                     <p class="mt-1 font-Poppins text-[11px] leading-5 text-white/40 light:text-black/50">{{ stat.label
-                        }}</p>
+                    }}</p>
                 </div>
             </section>
         </main>
@@ -396,6 +397,12 @@ onMounted(() => {
                     </div>
                 </article>
             </div>
+        </main>
+    </section>
+
+    <section class="w-full 2xl:px-3 px-3 md:px-10 py-8">
+        <main class="mx-auto max-w-5xl w-full">
+            <GithubContributions />
         </main>
     </section>
 </template>

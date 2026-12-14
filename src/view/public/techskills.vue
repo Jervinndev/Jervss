@@ -6,7 +6,7 @@ const skillCount = skillGroups.reduce((total, group) => total + group.skills.len
 </script>
 
 <template>
-    <section class="w-full px-3 mt-10 pb-12 transition-colors duration-500">
+    <section class="w-full 2xl:px-3 px-3 md:px-10 mt-10 pb-12 transition-colors duration-500">
         <div class="mx-auto max-w-5xl w-full">
             <div class="flex items-center justify-between py-3">
                 <router-link to="/hero"

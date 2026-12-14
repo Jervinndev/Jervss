@@ -1,5 +1,4 @@
 <script setup>
-import { ref, onMounted, onUnmounted } from 'vue';
 import { Menu, X } from '@lucide/vue';
 
 const emit = defineEmits(['toggle-sidebar']);
@@ -8,30 +7,19 @@ const props = defineProps({
     isSidebarOpen: {
         type: Boolean,
         required: true
-    }
+    },
+    isScrolled: {
+        type: Boolean,
+        required: true
+    },
 })
-
-const isScrolled = ref(false);
-
-const handleScroll = () => {
-    isScrolled.value = window.scrollY > 50;
-};
-
-onMounted(() => {
-    handleScroll(); // Para ma-check agad kahit nag-refresh sa gitna ng page
-    window.addEventListener('scroll', handleScroll);
-});
-
-onUnmounted(() => {
-    window.removeEventListener('scroll', handleScroll);
-});
 </script>
 
 <template>
-    <section class="flex w-full 2xl:hidden md:flex lg:hidden"
-        :class="isScrolled ? 'border-b light:border-black/10 border-white/10' : 'border-b border-transparent'">
-        <!-- 2. Ilipat ang :class sa <header> na naka-fixed -->
-        <header class="fixed top-0 left-0 z-100 w-full light:bg-white/90 bg-black/90 backdrop-blur-2xl px-6 py-4">
+    <section class="flex w-full md:flex lg:hidden">
+        <header
+            class="fixed top-0 left-0 z-100 w-full border-b px-6 py-4 backdrop-blur-2xl light:bg-white/90 bg-black/90"
+            :class="props.isScrolled ? 'border-white/10 light:border-black/10' : 'border-transparent'">
             <div class="flex items-center justify-between">
                 <h1 class="text-lg font-bold font-mono light:text-black text-white">JV</h1>
                 <button type="button" @click="emit('toggle-sidebar')"
