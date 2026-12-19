@@ -41,7 +41,18 @@ onMounted(async () => {
 </script>
 
 <template>
+    <div class="mb-5 flex items-end justify-between gap-4 border-b border-white/10 pb-3 light:border-black/10">
+        <div>
+            <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-lime-300 light:text-lime-800">
+                05 / Contribution
+            </p>
+            <h2 class="mt-1 font-Poppins text-lg font-medium text-white light:text-black">
+                Github
+            </h2>
+        </div>
+    </div>
     <p v-if="error" class="p-4 text-sm text-neutral-500">{{ error }}</p>
+
     <div v-else-if="weeks.length"
         class="w-full overflow-x-auto rounded-xl border border-neutral-800 light:border-neutral-200 light:bg-white bg-black p-4 text-[11px] text-neutral-500">
         <!-- Months -->
