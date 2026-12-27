@@ -18,7 +18,7 @@ const props = defineProps({
 <template>
     <section class="flex w-full md:flex lg:hidden">
         <header
-            class="fixed top-0 left-0 z-100 w-full border-b px-6 py-4 backdrop-blur-2xl light:bg-white/90 bg-black/90"
+            class="fixed top-0 left-0 z-100 w-full border-b px-6 py-4 backdrop-blur-2xl light:bg-white/90 bg-[#0e0e0f]"
             :class="props.isScrolled ? 'border-white/10 light:border-black/10' : 'border-transparent'">
             <div class="flex items-center justify-between">
                 <h1 class="text-lg font-bold font-mono light:text-black text-white">JV</h1>
