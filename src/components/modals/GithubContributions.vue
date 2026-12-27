@@ -54,7 +54,7 @@ onMounted(async () => {
     <p v-if="error" class="p-4 text-sm text-neutral-500">{{ error }}</p>
 
     <div v-else-if="weeks.length"
-        class="w-full overflow-x-auto rounded-xl border border-neutral-800 light:border-neutral-200 light:bg-white bg-black p-4 text-[11px] text-neutral-500">
+        class="w-full overflow-x-auto rounded-xl border border-neutral-800 light:border-neutral-200 light:bg-white p-4 text-[11px] text-neutral-500">
         <!-- Months -->
         <div class="flex pl-8 mb-1.5 text-neutral-300 light:text-neutral-700">
             <span v-for="(w, i) in weeks" :key="i" class="w-[15px] shrink-0">

@@ -29,8 +29,8 @@ watch(() => route.fullPath, async () => {
 
 <template>
     <Header :is-sidebar-open="isSidebarOpen" :is-scrolled="isScrolled" @toggle-sidebar="toggleSidebar" />
-    <section class="flex w-full h-screen light:bg-white/95 bg-black/94">
-        <div class="2xl:pr-0 2xl:p-4 ">
+    <section class="flex w-full h-screen light:bg-white/95 bg-[#0e0e0f]">
+        <div class="2xl:pr-0 ">
             <Sidebar :isOpen="isSidebarOpen" @close="isSidebarOpen = false" />
         </div>
         <div ref="pageScroller" class="flex-1 h-full overflow-y-auto p-4 pt-10 lg:pt-4" @scroll="handlePageScroll">

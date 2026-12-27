@@ -183,7 +183,7 @@ onMounted(() => {
                 </div>
                 <div class="grid md:grid-cols-3 gap-3">
                     <article v-for="item in highlights" :key="item.number"
-                        class="rounded-lg border border-gray-300/10 light:border-black/10 bg-black light:bg-white p-4 md:p-5">
+                        class="rounded-lg border border-gray-300/10 light:border-black/10 light:bg-white p-4 md:p-5">
                         <p class="font-mono text-xs text-white/35 light:text-black/35">{{ item.number }}</p>
                         <h3 class="mt-4 font-Poppins text-sm font-medium text-white/80 light:text-black/80">
                             {{ item.title }}
@@ -287,7 +287,7 @@ onMounted(() => {
             <div
                 class="mx-auto max-w-5xl w-full grid 2xl:grid-cols-3 md:grid-cols-3 grid-cols-1 pt-2 2xl:gap-4 gap-3.5">
                 <article ref="proj" v-for="(data, index) in selectedProjects" :key="data.id"
-                    class="group border border-white/10 light:border-black/10">
+                    class="group border border-white/10 light:border-black/10 light:bg-white">
                     <router-link to="/projects"
                         class="relative block w-full overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime-300"
                         :aria-label="`View ${data.title} project details`">
@@ -359,7 +359,7 @@ onMounted(() => {
                     </div>
                     <ul class="grid grid-cols-2 gap-2">
                         <li v-for="skill in group.skills" :key="skill.name"
-                            class="flex min-h-12 items-center gap-2 border border-white/5 bg-black px-2.5 py-2 light:border-black/5 light:bg-white">
+                            class="flex min-h-12 items-center gap-2 border border-white/5 px-2.5 py-2 light:border-black/5 light:bg-white">
                             <Icon :icon="skill.icon" class="h-5 w-5 shrink-0 text-lime-300 light:text-lime-800"
                                 aria-hidden="true" />
                             <span class="text-xs text-white/70 light:text-black/70">{{ skill.name }}</span>
@@ -385,7 +385,7 @@ onMounted(() => {
             </div>
             <div class="grid gap-3 md:grid-cols-3">
                 <article v-for="item in education" :key="item.id"
-                    class="flex items-center gap-4 rounded-lg border border-white/10 bg-black p-3 light:border-black/10 light:bg-white">
+                    class="flex items-center gap-4 rounded-lg border border-white/10 p-3 light:border-black/10 light:bg-white">
                     <img :src="item.img" :alt="item.school"
                         class="h-12 w-12 shrink-0 rounded-full object-cover grayscale transition duration-300 hover:grayscale-0">
                     <div class="min-w-0">

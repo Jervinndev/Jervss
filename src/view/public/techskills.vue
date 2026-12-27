@@ -63,7 +63,7 @@ const skillCount = skillGroups.reduce((total, group) => total + group.skills.len
                         </div>
                         <ul class="grid grid-cols-2 gap-3">
                             <li v-for="skill in group.skills" :key="skill.name"
-                                class="flex min-h-14 items-center gap-3 border border-white/5 bg-black px-3 py-2 light:border-black/5 light:bg-white">
+                                class="flex min-h-14 items-center gap-3 border border-white/5 px-3 py-2 light:border-black/5 light:bg-white">
                                 <Icon :icon="skill.icon" class="h-6 w-6 shrink-0 text-lime-300 light:text-lime-800"
                                     aria-hidden="true" />
                                 <span class="text-sm text-white/70 light:text-black/70">{{ skill.name }}</span>
